@@ -43,4 +43,9 @@ git push origin main
   падает на emoji в выводе под cp1251).
 - Сборку проверяй до пуша: все ссылки `video`/`videoMp4` в мастер-JSON должны
   иметь файлы на диске, обe обложки темы (`videothemes/themeNN.png` +
-  `videothemes/subthemebc/<bg>.png`) — на месте.
+  `videothemes/subthemebc/<bg>.png`) — на месте, у клипов новой темы дорамы и
+  долитых серий — mp3 в `video/<папка>/mp3/`, закоммиченные вместе с клипами
+  (`python -X utf8 ../kimchi-server/tools/course_audio.py --check` → «нарезать: 0»;
+  босс 2026-11-22, дословно: «проверь заодно пайплайн ведь теперь для дорам при
+  заливке новых нам всегда нужно нарезать сразу mp3»). Порядок —
+  `reports/agent_inbox/README.md` §Что проверять в videotheme.
