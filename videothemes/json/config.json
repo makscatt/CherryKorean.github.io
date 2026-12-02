@@ -1826,7 +1826,7 @@
     ],
     "title_en": "A Love Other Than Yours\n너 말고 다른 연애",
     "totalCount": 459,
-    "hasNew": true,
+    "hasNew": false,
     "name": "Любовь, но не с тобой\n너 말고 다른 연애",
     "name_en": "A Love Other Than Yours\n너 말고 다른 연애"
   },
@@ -1877,5 +1877,33 @@
     "hasNew": false,
     "name": "Силачка До Бон Сун\n힘쎈여자 도봉순",
     "name_en": "Strong Girl Bong-soon\n힘쎈여자 도봉순"
+  },
+  "theme57": {
+    "coverImage": "videothemes/subthemebc/skzcode.png",
+    "title": "SKZ CODE\n스트레이 키즈",
+    "masterJsonPath": "videothemes/json/videotheme61.json",
+    "targetPageUrl": "video_list_template.html",
+    "blocks": [
+      {
+        "name": "1",
+        "key": "b1",
+        "name_en": "1"
+      },
+      {
+        "name": "2",
+        "key": "b2",
+        "name_en": "2"
+      },
+      {
+        "name": "3",
+        "key": "b3",
+        "name_en": "3"
+      }
+    ],
+    "title_en": "SKZ CODE\n스트레이 키즈",
+    "totalCount": 66,
+    "hasNew": true,
+    "name": "SKZ CODE\n스트레이 키즈",
+    "name_en": "SKZ CODE\n스트레이 키즈"
   }
 }

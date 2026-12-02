@@ -1,0 +1,625 @@
+{
+  "b1": [
+    {
+      "drama": "SKZ CODE",
+      "episode": "106",
+      "video": "video/skzcode/여행을 떠나요.webm",
+      "videoMp4": "video/skzcode/mp4/여행을 떠나요.mp4",
+      "korean": "여행을 떠나요~",
+      "russian": "Отправляемся в путешествие!",
+      "new": true,
+      "english": "Let's go on a trip!",
+      "timing": "00:27",
+      "isNew": true
+    },
+    {
+      "video": "video/skzcode/약간 단체 그.webm",
+      "videoMp4": "video/skzcode/mp4/약간 단체 그.mp4",
+      "korean": "약간 단체 그...",
+      "russian": "Это как будто групповой такой...",
+      "new": true,
+      "english": "Kind of like a group, uh...",
+      "timing": "00:40"
+    },
+    {
+      "video": "video/skzcode/라차로그 느낌이네요.webm",
+      "videoMp4": "video/skzcode/mp4/라차로그 느낌이네요.mp4",
+      "korean": "라차로그 느낌이네요?",
+      "russian": "Похоже на RACHA LOG?",
+      "new": true,
+      "english": "Feels like a RACHA LOG?",
+      "timing": "00:43",
+      "note": "라차로그 — RACHA LOG, влог-шоу Stray Kids, где участники снимаются тройками"
+    },
+    {
+      "video": "video/skzcode/와 이거 뭐야.webm",
+      "videoMp4": "video/skzcode/mp4/와 이거 뭐야.mp4",
+      "korean": "와, 이거 뭐야?",
+      "russian": "Ого, это что такое?",
+      "new": true,
+      "english": "Whoa, what is this?",
+      "timing": "00:47"
+    },
+    {
+      "video": "video/skzcode/미쳤다.webm",
+      "videoMp4": "video/skzcode/mp4/미쳤다.mp4",
+      "korean": "미쳤다.",
+      "russian": "С ума сойти.",
+      "new": true,
+      "english": "That's insane.",
+      "timing": "00:49"
+    },
+    {
+      "video": "video/skzcode/그거 냈던 거죠.webm",
+      "videoMp4": "video/skzcode/mp4/그거 냈던 거죠.mp4",
+      "korean": "그거 냈던 거죠?",
+      "russian": "Это же то, что предлагали, да?",
+      "new": true,
+      "english": "That's the one that was pitched, right?",
+      "timing": "00:52",
+      "note": "냈던 — 내다 «выдвинуть (идею)»: речь об идее поездки"
+    },
+    {
+      "video": "video/skzcode/대한민국 지도를 펼쳐놓고.webm",
+      "videoMp4": "video/skzcode/mp4/대한민국 지도를 펼쳐놓고.mp4",
+      "korean": "대한민국 지도를 펼쳐놓고",
+      "russian": "Расстилаем карту Кореи и",
+      "new": true,
+      "english": "We spread out a map of Korea,",
+      "timing": "00:53"
+    },
+    {
+      "video": "video/skzcode/다트를 던져서.webm",
+      "videoMp4": "video/skzcode/mp4/다트를 던져서.mp4",
+      "korean": "다트를 던져서",
+      "russian": "бросаем дротик —",
+      "new": true,
+      "english": "throw a dart,",
+      "timing": "00:55",
+      "group": 1
+    },
+    {
+      "video": "video/skzcode/꽂히는 곳으로 바로 떠납시다.webm",
+      "videoMp4": "video/skzcode/mp4/꽂히는 곳으로 바로 떠납시다.mp4",
+      "korean": "꽂히는 곳으로 바로 떠납시다.",
+      "russian": "куда воткнётся, туда сразу и едем.",
+      "new": true,
+      "english": "and wherever it lands, we head straight there.",
+      "timing": "00:57",
+      "group": 1
+    },
+    {
+      "video": "video/skzcode/기차로 가면 몇 시간이지_ 두 시간.webm",
+      "videoMp4": "video/skzcode/mp4/기차로 가면 몇 시간이지_ 두 시간.mp4",
+      "korean": "기차로 가면 몇 시간이지? 두 시간?",
+      "russian": "На поезде сколько ехать? Часа два?",
+      "new": true,
+      "english": "How long is it by train? Two hours?",
+      "timing": "01:26"
+    },
+    {
+      "video": "video/skzcode/좋은데.webm",
+      "videoMp4": "video/skzcode/mp4/좋은데.mp4",
+      "korean": "좋은데?",
+      "russian": "А что, неплохо!",
+      "new": true,
+      "english": "That's nice!",
+      "timing": "01:35"
+    },
+    {
+      "video": "video/skzcode/잠깐 여기 서 있어봐 연습 좀 할게요.webm",
+      "videoMp4": "video/skzcode/mp4/잠깐 여기 서 있어봐 연습 좀 할게요.mp4",
+      "korean": "잠깐 여기 서 있어봐, 연습 좀 할게요.",
+      "russian": "Постой-ка тут, я потренируюсь.",
+      "new": true,
+      "english": "Stand here a sec, I'll practice a bit.",
+      "timing": "01:49"
+    },
+    {
+      "video": "video/skzcode/아니 진짜 여러분 찐입니다 진짜 이거.webm",
+      "videoMp4": "video/skzcode/mp4/아니 진짜 여러분 찐입니다 진짜 이거.mp4",
+      "korean": "아니 진짜 여러분, 찐입니다 진짜 이거.",
+      "russian": "Нет, правда, народ, это всё по-настоящему.",
+      "new": true,
+      "english": "No, seriously, guys, this is for real.",
+      "timing": "02:05",
+      "note": "찐 — сленг, сокращение от 진짜 «настоящий»"
+    },
+    {
+      "video": "video/skzcode/네가 아이돌 하는 이유가 있었네.webm",
+      "videoMp4": "video/skzcode/mp4/네가 아이돌 하는 이유가 있었네.mp4",
+      "korean": "네가 아이돌 하는 이유가 있었네!",
+      "russian": "Не зря ты айдол!",
+      "new": true,
+      "english": "No wonder you're an idol!",
+      "timing": "02:26"
+    },
+    {
+      "video": "video/skzcode/이건 꽝이죠.webm",
+      "videoMp4": "video/skzcode/mp4/이건 꽝이죠.mp4",
+      "korean": "이건 꽝이죠?",
+      "russian": "Это ведь промах, да?",
+      "new": true,
+      "english": "This one's a miss, right?",
+      "timing": "03:10"
+    },
+    {
+      "video": "video/skzcode/그냥 여기로 맞추면 되는 거 아니야.webm",
+      "videoMp4": "video/skzcode/mp4/그냥 여기로 맞추면 되는 거 아니야.mp4",
+      "korean": "그냥 여기로 맞추면 되는 거 아니야?",
+      "russian": "Просто попасть сюда — и всё, разве нет?",
+      "new": true,
+      "english": "Can't you just hit it right here?",
+      "timing": "04:18",
+      "note": "맞추면 — в речи вместо нормативного 맞히면 «попасть в цель»"
+    },
+    {
+      "video": "video/skzcode/나 양양 좋아 나 양양 너무 좋아.webm",
+      "videoMp4": "video/skzcode/mp4/나 양양 좋아 나 양양 너무 좋아.mp4",
+      "korean": "나 양양 좋아, 나 양양 너무 좋아.",
+      "russian": "Мне нравится Янъян, очень нравится Янъян!",
+      "new": true,
+      "english": "I like Yangyang, I really like Yangyang!",
+      "timing": "06:41",
+      "note": "양양 — город Янъян на восточном побережье"
+    },
+    {
+      "video": "video/skzcode/어디든 좋긴 한데 우리가 오늘 그게 있어.webm",
+      "videoMp4": "video/skzcode/mp4/어디든 좋긴 한데 우리가 오늘 그게 있어.mp4",
+      "korean": "어디든 좋긴 한데 우리가 오늘 그게 있어.",
+      "russian": "Куда угодно — хорошо, но у нас сегодня есть одна штука.",
+      "new": true,
+      "english": "Anywhere's fine, but we've got that thing today.",
+      "timing": "06:44"
+    },
+    {
+      "video": "video/skzcode/탈 것이 다 달라.webm",
+      "videoMp4": "video/skzcode/mp4/탈 것이 다 달라.mp4",
+      "korean": "탈 것이 다 달라.",
+      "russian": "Транспорт у всех разный.",
+      "new": true,
+      "english": "Everyone's ride is different.",
+      "timing": "06:47"
+    },
+    {
+      "video": "video/skzcode/차 타고는 2시간인데.webm",
+      "videoMp4": "video/skzcode/mp4/차 타고는 2시간인데.mp4",
+      "korean": "차 타고는 2시간인데",
+      "russian": "На машине — два часа, но",
+      "new": true,
+      "english": "By car it's two hours, but",
+      "timing": "06:49"
+    },
+    {
+      "video": "video/skzcode/용돈 하나씩 뽑아야지.webm",
+      "videoMp4": "video/skzcode/mp4/용돈 하나씩 뽑아야지.mp4",
+      "korean": "용돈 하나씩 뽑아야지.",
+      "russian": "Каждому надо вытянуть себе карманные деньги.",
+      "new": true,
+      "english": "Everyone has to draw their pocket money.",
+      "timing": "07:14"
+    },
+    {
+      "video": "video/skzcode/많이 바뀌었네.webm",
+      "videoMp4": "video/skzcode/mp4/많이 바뀌었네.mp4",
+      "korean": "많이 바뀌었네.",
+      "russian": "Сильно поменялось.",
+      "new": true,
+      "english": "It's changed a lot.",
+      "timing": "07:59"
+    }
+  ],
+  "b2": [
+    {
+      "drama": "SKZ CODE",
+      "episode": "106",
+      "video": "video/skzcode/고생 좀 해_ 형이 다 해줄게.webm",
+      "videoMp4": "video/skzcode/mp4/고생 좀 해_ 형이 다 해줄게.mp4",
+      "korean": "고생 좀 해, 형이 다 해줄게.",
+      "russian": "Потерпи немного, хён всё сделает.",
+      "new": true,
+      "english": "Hang in there, hyung's got this.",
+      "timing": "09:18",
+      "isNew": true
+    },
+    {
+      "video": "video/skzcode/오케이 다 왔어 다 왔어 다 왔어.webm",
+      "videoMp4": "video/skzcode/mp4/오케이 다 왔어 다 왔어 다 왔어.mp4",
+      "korean": "오케이, 다 왔어! 다 왔어! 다 왔어!",
+      "russian": "Окей, почти! Почти! Почти!",
+      "new": true,
+      "english": "Okay, almost! Almost! Almost!",
+      "timing": "10:05"
+    },
+    {
+      "video": "video/skzcode/뭐하는 거야.webm",
+      "videoMp4": "video/skzcode/mp4/뭐하는 거야.mp4",
+      "korean": "뭐 하는 거야?",
+      "russian": "Ты что творишь?",
+      "new": true,
+      "english": "What are you doing?",
+      "timing": "10:22"
+    },
+    {
+      "video": "video/skzcode/뭐하냐고.webm",
+      "videoMp4": "video/skzcode/mp4/뭐하냐고.mp4",
+      "korean": "뭐하냐고~",
+      "russian": "Что ты делаешь, спрашиваю!",
+      "new": true,
+      "english": "I said, what are you doing?",
+      "timing": "10:57"
+    },
+    {
+      "video": "video/skzcode/잡혔어_ 완전 딱 보면 알아 이게.webm",
+      "videoMp4": "video/skzcode/mp4/잡혔어_ 완전 딱 보면 알아 이게.mp4",
+      "korean": "잡혔어! 완전 딱 보면 알아, 이게.",
+      "russian": "Зацепилось! Тут сразу видно, точно.",
+      "new": true,
+      "english": "It's caught! You can tell right away.",
+      "timing": "11:43"
+    },
+    {
+      "video": "video/skzcode/그럼 우리 용돈 체크해보자.webm",
+      "videoMp4": "video/skzcode/mp4/그럼 우리 용돈 체크해보자.mp4",
+      "korean": "그럼 우리 용돈 체크해보자!",
+      "russian": "Тогда давайте проверим наши карманные деньги!",
+      "new": true,
+      "english": "Then let's check our pocket money!",
+      "timing": "12:35"
+    },
+    {
+      "video": "video/skzcode/근데 50만원이 안 되네.webm",
+      "videoMp4": "video/skzcode/mp4/근데 50만원이 안 되네.mp4",
+      "korean": "근데 50만 원이 안 되네?",
+      "russian": "Но до 500 тысяч вон не дотягивает?",
+      "new": true,
+      "english": "But it doesn't even reach 500,000 won?",
+      "timing": "13:37"
+    },
+    {
+      "video": "video/skzcode/자 이제 탈 거를 뽑아볼까요.webm",
+      "videoMp4": "video/skzcode/mp4/자 이제 탈 거를 뽑아볼까요.mp4",
+      "korean": "자, 이제 탈 거를 뽑아볼까요?",
+      "russian": "Ну что, теперь тянем транспорт?",
+      "new": true,
+      "english": "Alright, shall we draw our ride now?",
+      "timing": "13:49"
+    },
+    {
+      "video": "video/skzcode/자전거 나와서 거기까지 못 가는 것도 재밌겠다.webm",
+      "videoMp4": "video/skzcode/mp4/자전거 나와서 거기까지 못 가는 것도 재밌겠다.mp4",
+      "korean": "자전거 나와서 거기까지 못 가는 것도 재밌겠다.",
+      "russian": "Будет смешно, если выпадет велосипед и мы туда не доедем.",
+      "new": true,
+      "english": "It'd be funny if we got a bike and couldn't make it there.",
+      "timing": "14:31"
+    },
+    {
+      "video": "video/skzcode/뭔데 떨리냐.webm",
+      "videoMp4": "video/skzcode/mp4/뭔데 떨리냐.mp4",
+      "korean": "뭔데 떨리냐?",
+      "russian": "С чего это так волнительно?",
+      "new": true,
+      "english": "Why is this so nerve-wracking?",
+      "timing": "14:44"
+    },
+    {
+      "video": "video/skzcode/근데 우리 돈을 생각해야 돼.webm",
+      "videoMp4": "video/skzcode/mp4/근데 우리 돈을 생각해야 돼.mp4",
+      "korean": "근데 우리 돈을 생각해야 돼.",
+      "russian": "Но нам надо думать о деньгах.",
+      "new": true,
+      "english": "But we have to think about our money.",
+      "timing": "15:28"
+    },
+    {
+      "video": "video/skzcode/와 삼겹살 좋다 와.webm",
+      "videoMp4": "video/skzcode/mp4/와 삼겹살 좋다 와.mp4",
+      "korean": "와, 삼겹살 좋다, 와!",
+      "russian": "Ого, самгёпсаль — отлично!",
+      "new": true,
+      "english": "Whoa, samgyeopsal, nice!",
+      "timing": "15:42"
+    },
+    {
+      "video": "video/skzcode/이쯤 빌런 하나 있어야지.webm",
+      "videoMp4": "video/skzcode/mp4/이쯤 빌런 하나 있어야지.mp4",
+      "korean": "이쯤 빌런 하나 있어야지.",
+      "russian": "Тут как раз нужен один злодей.",
+      "new": true,
+      "english": "We need a villain about now.",
+      "timing": "15:44"
+    },
+    {
+      "video": "video/skzcode/나 진짜 내가 먹고 싶은 거 있는데.webm",
+      "videoMp4": "video/skzcode/mp4/나 진짜 내가 먹고 싶은 거 있는데.mp4",
+      "korean": "나 진짜 내가 먹고 싶은 거 있는데?",
+      "russian": "А у меня есть то, что правда хочется съесть.",
+      "new": true,
+      "english": "There's something I really want to eat, though.",
+      "timing": "16:06"
+    },
+    {
+      "video": "video/skzcode/저는 양식으로 하겠습니다.webm",
+      "videoMp4": "video/skzcode/mp4/저는 양식으로 하겠습니다.mp4",
+      "korean": "저는 양식으로 하겠습니다.",
+      "russian": "Я выбираю европейскую кухню.",
+      "new": true,
+      "english": "I'll go with Western food.",
+      "timing": "16:23"
+    },
+    {
+      "video": "video/skzcode/나 그냥 휴게소 갈게_ 휴게소.webm",
+      "videoMp4": "video/skzcode/mp4/나 그냥 휴게소 갈게_ 휴게소.mp4",
+      "korean": "나 그냥 휴게소 갈게, 휴게소.",
+      "russian": "Я просто выберу придорожную зону отдыха, зону отдыха.",
+      "new": true,
+      "english": "I'll just go with the rest stop, the rest stop.",
+      "timing": "16:24"
+    },
+    {
+      "video": "video/skzcode/자 돌릴게요.webm",
+      "videoMp4": "video/skzcode/mp4/자 돌릴게요.mp4",
+      "korean": "자, 돌릴게요.",
+      "russian": "Так, кручу.",
+      "new": true,
+      "english": "Okay, spinning.",
+      "timing": "16:39"
+    },
+    {
+      "video": "video/skzcode/이건 또 걸리기 싫다.webm",
+      "videoMp4": "video/skzcode/mp4/이건 또 걸리기 싫다.mp4",
+      "korean": "이건 또 걸리기 싫다.",
+      "russian": "Вот на это попасть совсем не хочется.",
+      "new": true,
+      "english": "I really don't want to land on this one.",
+      "timing": "17:27"
+    },
+    {
+      "video": "video/skzcode/와_ 여행 가요.webm",
+      "videoMp4": "video/skzcode/mp4/와_ 여행 가요.mp4",
+      "korean": "와, 여행 가요!",
+      "russian": "Ура, едем в путешествие!",
+      "new": true,
+      "english": "Yay, we're going on a trip!",
+      "timing": "17:49"
+    },
+    {
+      "video": "video/skzcode/생각보다 차가 좋은데.webm",
+      "videoMp4": "video/skzcode/mp4/생각보다 차가 좋은데.mp4",
+      "korean": "생각보다 차가 좋은데?",
+      "russian": "Машина-то лучше, чем ожидалось!",
+      "new": true,
+      "english": "The car's nicer than expected!",
+      "timing": "17:53"
+    },
+    {
+      "video": "video/skzcode/얘들아 오빠 앞자리 좀 탈게.webm",
+      "videoMp4": "video/skzcode/mp4/얘들아 오빠 앞자리 좀 탈게.mp4",
+      "korean": "얘들아, 오빠 앞자리 좀 탈게.",
+      "russian": "Ребята, оппа сядет впереди.",
+      "new": true,
+      "english": "Guys, oppa's taking the front seat.",
+      "timing": "17:55",
+      "note": "오빠 — в шутку о себе: парень говорит парням"
+    },
+    {
+      "video": "video/skzcode/혹시 백숙 먹고 싶어서 가려고 하는데.webm",
+      "videoMp4": "video/skzcode/mp4/혹시 백숙 먹고 싶어서 가려고 하는데.mp4",
+      "korean": "혹시 백숙 먹고 싶어서 가려고 하는데",
+      "russian": "Мы хотим заехать к вам поесть пэксук,",
+      "new": true,
+      "english": "We'd like to come by to eat baeksuk,",
+      "timing": "18:17",
+      "note": "백숙 — курица, сваренная целиком в бульоне"
+    }
+  ],
+  "b3": [
+    {
+      "drama": "SKZ CODE",
+      "episode": "106",
+      "video": "video/skzcode/스태프분들이랑 같이 들어가서 촬영해도 될까요.webm",
+      "videoMp4": "video/skzcode/mp4/스태프분들이랑 같이 들어가서 촬영해도 될까요.mp4",
+      "korean": "스태프분들이랑 같이 들어가서 촬영해도 될까요?",
+      "russian": "можно мы зайдём со съёмочной группой и поснимаем?",
+      "new": true,
+      "english": "could we come in with our staff and film?",
+      "timing": "18:22",
+      "isNew": true
+    },
+    {
+      "video": "video/skzcode/아이고 감사합니다. 너무 감사합니다.webm",
+      "videoMp4": "video/skzcode/mp4/아이고 감사합니다. 너무 감사합니다.mp4",
+      "korean": "아이고, 감사합니다. 너무 감사합니다.",
+      "russian": "Ой, спасибо! Огромное спасибо!",
+      "new": true,
+      "english": "Oh, thank you! Thank you so much!",
+      "timing": "18:29"
+    },
+    {
+      "video": "video/skzcode/한 40분 안으로 가겠습니다.webm",
+      "videoMp4": "video/skzcode/mp4/한 40분 안으로 가겠습니다.mp4",
+      "korean": "한 40분 안으로 가겠습니다.",
+      "russian": "Будем минут через сорок.",
+      "new": true,
+      "english": "We'll be there in about 40 minutes.",
+      "timing": "18:36"
+    },
+    {
+      "video": "video/skzcode/양양은 생각보다 날씨가 괜찮아. 21도.webm",
+      "videoMp4": "video/skzcode/mp4/양양은 생각보다 날씨가 괜찮아. 21도.mp4",
+      "korean": "양양은 생각보다 날씨가 괜찮아. 21도.",
+      "russian": "В Янъяне погода лучше, чем думалось. 21 градус.",
+      "new": true,
+      "english": "The weather in Yangyang is better than expected. 21 degrees.",
+      "timing": "18:44"
+    },
+    {
+      "video": "video/skzcode/나 369 하고 싶은데 369 해도 되냐.webm",
+      "videoMp4": "video/skzcode/mp4/나 369 하고 싶은데 369 해도 되냐.mp4",
+      "korean": "나 369 하고 싶은데, 369 해도 되냐?",
+      "russian": "Хочу сыграть в «369», можно в «369»?",
+      "new": true,
+      "english": "I want to play 369, can we play 369?",
+      "timing": "18:49",
+      "note": "369 (삼육구) — игра на счёт: на 3, 6 и 9 хлопают вместо числа"
+    },
+    {
+      "video": "video/skzcode/바다 보고 카페 갔다가 집에 갈까.webm",
+      "videoMp4": "video/skzcode/mp4/바다 보고 카페 갔다가 집에 갈까.mp4",
+      "korean": "바다 보고 카페 갔다가 집에 갈까?",
+      "russian": "Посмотрим на море, зайдём в кафе и домой?",
+      "new": true,
+      "english": "Shall we see the sea, stop by a café and head home?",
+      "timing": "19:18"
+    },
+    {
+      "video": "video/skzcode/아 이제 슬 배고프긴 하다 근데.webm",
+      "videoMp4": "video/skzcode/mp4/아 이제 슬 배고프긴 하다 근데.mp4",
+      "korean": "아 이제 슬 배고프긴 하다, 근데.",
+      "russian": "Вообще-то уже потихоньку хочется есть.",
+      "new": true,
+      "english": "I'm actually starting to get hungry now.",
+      "timing": "19:42",
+      "note": "슬 — разговорное сокращение 슬슬 «потихоньку»"
+    },
+    {
+      "video": "video/skzcode/아 배고파.webm",
+      "videoMp4": "video/skzcode/mp4/아 배고파.mp4",
+      "korean": "아, 배고파.",
+      "russian": "Ох, есть хочу.",
+      "new": true,
+      "english": "Ugh, I'm hungry.",
+      "timing": "19:46"
+    },
+    {
+      "video": "video/skzcode/뭐 어떻게 시킬까.webm",
+      "videoMp4": "video/skzcode/mp4/뭐 어떻게 시킬까.mp4",
+      "korean": "뭐 어떻게 시킬까?",
+      "russian": "Ну, что закажем?",
+      "new": true,
+      "english": "So, what should we order?",
+      "timing": "20:15"
+    },
+    {
+      "video": "video/skzcode/야 근데 이렇게 하면 26만 원이야.webm",
+      "videoMp4": "video/skzcode/mp4/야 근데 이렇게 하면 26만 원이야.mp4",
+      "korean": "야, 근데 이렇게 하면 26만 원이야.",
+      "russian": "Слушай, а так выходит 260 тысяч вон.",
+      "new": true,
+      "english": "Hey, but this way it comes to 260,000 won.",
+      "timing": "20:20"
+    },
+    {
+      "video": "video/skzcode/야 더덕 막걸리 먹으면 진짜 건강해질 것 같지 않냐.webm",
+      "videoMp4": "video/skzcode/mp4/야 더덕 막걸리 먹으면 진짜 건강해질 것 같지 않냐.mp4",
+      "korean": "야, 더덕 막걸리 먹으면 진짜 건강해질 것 같지 않냐?",
+      "russian": "Слушай, от макколи с тодоком прям здоровее станешь, не?",
+      "new": true,
+      "english": "Hey, don't you feel like deodeok makgeolli would make you healthier?",
+      "timing": "20:37",
+      "note": "더덕 — корень тодок; 막걸리 — рисовое вино макколи"
+    },
+    {
+      "video": "video/skzcode/미리 게임을 해놓을래.webm",
+      "videoMp4": "video/skzcode/mp4/미리 게임을 해놓을래.mp4",
+      "korean": "미리 게임을 해놓을래?",
+      "russian": "Может, заранее сыграем в игру?",
+      "new": true,
+      "english": "Want to do the game ahead of time?",
+      "timing": "20:50"
+    },
+    {
+      "video": "video/skzcode/어 좋아 좋아 좋아 좋아.webm",
+      "videoMp4": "video/skzcode/mp4/어 좋아 좋아 좋아 좋아.mp4",
+      "korean": "어, 좋아 좋아 좋아 좋아!",
+      "russian": "О, отлично, отлично, отлично!",
+      "new": true,
+      "english": "Oh, good, good, good, good!",
+      "timing": "21:59"
+    },
+    {
+      "video": "video/skzcode/형 할 수 있을 것 같아요. 왠지 맞을 것 같아요.webm",
+      "videoMp4": "video/skzcode/mp4/형 할 수 있을 것 같아요. 왠지 맞을 것 같아요.mp4",
+      "korean": "형, 할 수 있을 것 같아요. 왠지 맞을 것 같아요.",
+      "russian": "Хён, по-моему, получится. Почему-то кажется, что попаду.",
+      "new": true,
+      "english": "Hyung, I think I can do it. Somehow I feel I'll get it right.",
+      "timing": "22:39"
+    },
+    {
+      "video": "video/skzcode/아 아쉽다.webm",
+      "videoMp4": "video/skzcode/mp4/아 아쉽다.mp4",
+      "korean": "아, 아쉽다.",
+      "russian": "Эх, жаль.",
+      "new": true,
+      "english": "Aw, so close.",
+      "timing": "22:45"
+    },
+    {
+      "video": "video/skzcode/야 이걸 어떻게 잘라야 될까.webm",
+      "videoMp4": "video/skzcode/mp4/야 이걸 어떻게 잘라야 될까.mp4",
+      "korean": "야, 이걸 어떻게 잘라야 될까?",
+      "russian": "Слушай, как это резать-то?",
+      "new": true,
+      "english": "Hey, how should I cut this?",
+      "timing": "24:33"
+    },
+    {
+      "video": "video/skzcode/용과 한 번만 해주면 안 돼.webm",
+      "videoMp4": "video/skzcode/mp4/용과 한 번만 해주면 안 돼.mp4",
+      "korean": "용과 한 번만 해주면 안 돼?",
+      "russian": "Может, разок сделаешь питайю?",
+      "new": true,
+      "english": "Can't you do the dragon fruit just once?",
+      "timing": "25:32"
+    },
+    {
+      "video": "video/skzcode/이거 중심 잡는 거 알지 그거.webm",
+      "videoMp4": "video/skzcode/mp4/이거 중심 잡는 거 알지 그거.mp4",
+      "korean": "이거 중심 잡는 거 알지? 그거.",
+      "russian": "Знаешь же, тут главное — поймать центр? Вот это.",
+      "new": true,
+      "english": "You know it's about finding the center, right? That.",
+      "timing": "25:54"
+    },
+    {
+      "video": "video/skzcode/이렇게 계속 자르는 거야.webm",
+      "videoMp4": "video/skzcode/mp4/이렇게 계속 자르는 거야.mp4",
+      "korean": "이렇게 계속 자르는 거야!",
+      "russian": "Вот так и режешь дальше!",
+      "new": true,
+      "english": "You just keep cutting like this!",
+      "timing": "28:04"
+    },
+    {
+      "video": "video/skzcode/괜찮은데.webm",
+      "videoMp4": "video/skzcode/mp4/괜찮은데.mp4",
+      "korean": "괜찮은데?",
+      "russian": "Вроде нормально?",
+      "new": true,
+      "english": "Looks okay?",
+      "timing": "28:10"
+    },
+    {
+      "video": "video/skzcode/너의 줏대를 지켜.webm",
+      "videoMp4": "video/skzcode/mp4/너의 줏대를 지켜.mp4",
+      "korean": "너의 줏대를 지켜!",
+      "russian": "Не изменяй себе!",
+      "new": true,
+      "english": "Stick to your guns!",
+      "timing": "28:35"
+    },
+    {
+      "video": "video/skzcode/안되겠지.webm",
+      "videoMp4": "video/skzcode/mp4/안되겠지.mp4",
+      "korean": "안 되겠지?",
+      "russian": "Не выйдет, да?",
+      "new": true,
+      "english": "It won't work, will it?",
+      "timing": "28:52"
+    }
+  ],
+  "b4": [],
+  "b5": []
+}
