@@ -1898,10 +1898,20 @@
         "name": "3",
         "key": "b3",
         "name_en": "3"
+      },
+      {
+        "name": "4",
+        "key": "b4",
+        "name_en": "4"
+      },
+      {
+        "name": "5",
+        "key": "b5",
+        "name_en": "5"
       }
     ],
     "title_en": "SKZ CODE\n스트레이 키즈",
-    "totalCount": 66,
+    "totalCount": 117,
     "hasNew": true,
     "name": "SKZ CODE\n스트레이 키즈",
     "name_en": "SKZ CODE\n스트레이 키즈"

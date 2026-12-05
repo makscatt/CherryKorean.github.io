@@ -9,8 +9,7 @@
       "russian": "Отправляемся в путешествие!",
       "new": true,
       "english": "Let's go on a trip!",
-      "timing": "00:27",
-      "isNew": true
+      "timing": "00:27"
     },
     {
       "video": "video/skzcode/약간 단체 그.webm",
@@ -219,8 +218,7 @@
       "russian": "Потерпи немного, хён всё сделает.",
       "new": true,
       "english": "Hang in there, hyung's got this.",
-      "timing": "09:18",
-      "isNew": true
+      "timing": "09:18"
     },
     {
       "video": "video/skzcode/오케이 다 왔어 다 왔어 다 왔어.webm",
@@ -424,8 +422,7 @@
       "russian": "можно мы зайдём со съёмочной группой и поснимаем?",
       "new": true,
       "english": "could we come in with our staff and film?",
-      "timing": "18:22",
-      "isNew": true
+      "timing": "18:22"
     },
     {
       "video": "video/skzcode/아이고 감사합니다. 너무 감사합니다.webm",
@@ -620,6 +617,481 @@
       "timing": "28:52"
     }
   ],
-  "b4": [],
-  "b5": []
+  "b4": [
+    {
+      "drama": "SKZ CODE",
+      "episode": "71",
+      "video": "video/skzcode/잘했지.webm",
+      "videoMp4": "video/skzcode/mp4/잘했지.mp4",
+      "korean": "잘했지",
+      "russian": "Хорошо вышло, да?",
+      "new": true,
+      "english": "That was good, right?",
+      "timing": "02:59",
+      "isNew": true
+    },
+    {
+      "video": "video/skzcode/너 다리 짧아서 못 하지.webm",
+      "videoMp4": "video/skzcode/mp4/너 다리 짧아서 못 하지.mp4",
+      "korean": "너 다리 짧아서 못 하지?",
+      "russian": "У тебя ноги короткие, не получится, да?",
+      "new": true,
+      "english": "Your legs are too short, so you can't, right?",
+      "timing": "03:26"
+    },
+    {
+      "video": "video/skzcode/와 간다.webm",
+      "videoMp4": "video/skzcode/mp4/와 간다.mp4",
+      "korean": "와 간다",
+      "russian": "Ух, понеслось!",
+      "new": true,
+      "english": "Whoa, here it goes!",
+      "timing": "03:40"
+    },
+    {
+      "video": "video/skzcode/재밌다.webm",
+      "videoMp4": "video/skzcode/mp4/재밌다.mp4",
+      "korean": "재밌다!",
+      "russian": "Весело!",
+      "new": true,
+      "english": "This is fun!",
+      "timing": "04:05"
+    },
+    {
+      "video": "video/skzcode/아 잠깐만.webm",
+      "videoMp4": "video/skzcode/mp4/아 잠깐만.mp4",
+      "korean": "아 잠깐만",
+      "russian": "Ой, погоди",
+      "new": true,
+      "english": "Oh, wait a sec",
+      "timing": "04:52"
+    },
+    {
+      "video": "video/skzcode/내가 잡아야 돼 이 세 명.webm",
+      "videoMp4": "video/skzcode/mp4/내가 잡아야 돼 이 세 명.mp4",
+      "korean": "내가 잡아야 돼 이 세 명",
+      "russian": "Мне надо поймать этих троих",
+      "new": true,
+      "english": "I have to catch these three",
+      "timing": "04:57"
+    },
+    {
+      "video": "video/skzcode/아 너무 웃기네.webm",
+      "videoMp4": "video/skzcode/mp4/아 너무 웃기네.mp4",
+      "korean": "아 너무 웃기네",
+      "russian": "Ой, как смешно",
+      "new": true,
+      "english": "Oh, this is so funny",
+      "timing": "06:41"
+    },
+    {
+      "video": "video/skzcode/자_ 저희의 두 번째 게임을 시작하겠습니다.webm",
+      "videoMp4": "video/skzcode/mp4/자_ 저희의 두 번째 게임을 시작하겠습니다.mp4",
+      "korean": "자, 저희의 두 번째 게임을 시작하겠습니다.",
+      "russian": "Итак, начинаем нашу вторую игру.",
+      "new": true,
+      "english": "Alright, let's begin our second game.",
+      "timing": "07:19"
+    },
+    {
+      "video": "video/skzcode/드론이 날아다닐 거예요.webm",
+      "videoMp4": "video/skzcode/mp4/드론이 날아다닐 거예요.mp4",
+      "korean": "드론이 날아다닐 거예요.",
+      "russian": "Будет летать дрон.",
+      "new": true,
+      "english": "A drone will be flying around.",
+      "timing": "07:31"
+    },
+    {
+      "video": "video/skzcode/거기서 간식을 떨어뜨려 줄 거예요.webm",
+      "videoMp4": "video/skzcode/mp4/거기서 간식을 떨어뜨려 줄 거예요.mp4",
+      "korean": "거기서 간식을 떨어뜨려 줄 거예요.",
+      "russian": "Он будет сбрасывать оттуда угощения.",
+      "new": true,
+      "english": "It'll drop snacks from up there.",
+      "timing": "07:32"
+    },
+    {
+      "video": "video/skzcode/야 이거 배틀그라운드 아니냐.webm",
+      "videoMp4": "video/skzcode/mp4/야 이거 배틀그라운드 아니냐.mp4",
+      "korean": "야 이거 배틀그라운드 아니냐?",
+      "russian": "Эй, это же PUBG, нет?",
+      "new": true,
+      "english": "Hey, isn't this PUBG?",
+      "timing": "07:59",
+      "note": "배틀그라운드 — компьютерная игра PUBG: Battlegrounds (с неба падают ящики с припасами)"
+    },
+    {
+      "video": "video/skzcode/야_ 드론 부셔.webm",
+      "videoMp4": "video/skzcode/mp4/야_ 드론 부셔.mp4",
+      "korean": "야, 드론 부셔!",
+      "russian": "Эй, ломай дрон!",
+      "new": true,
+      "english": "Hey, smash the drone!",
+      "timing": "08:15",
+      "note": "부셔 — разговорное произношение 부숴 (부수다 — ломать), разбирать как 부숴"
+    },
+    {
+      "video": "video/skzcode/여기야_ SOS_ 배고파요.webm",
+      "videoMp4": "video/skzcode/mp4/여기야_ SOS_ 배고파요.mp4",
+      "korean": "여기야! SOS! 배고파요!",
+      "russian": "Сюда! SOS! Есть хочу!",
+      "new": true,
+      "english": "Over here! SOS! I'm hungry!",
+      "timing": "08:28"
+    },
+    {
+      "video": "video/skzcode/좋은 말로 한 개 주세요.webm",
+      "videoMp4": "video/skzcode/mp4/좋은 말로 한 개 주세요.mp4",
+      "korean": "좋은 말로 한 개 주세요!",
+      "russian": "Пока прошу по-хорошему — дайте одну!",
+      "new": true,
+      "english": "I'm asking nicely — give me one!",
+      "timing": "08:53"
+    },
+    {
+      "video": "video/skzcode/야_ 어디가 너.webm",
+      "videoMp4": "video/skzcode/mp4/야_ 어디가 너.mp4",
+      "korean": "야! 어디가 너!",
+      "russian": "Эй! Ты куда?!",
+      "new": true,
+      "english": "Hey! Where are you going?!",
+      "timing": "09:06"
+    },
+    {
+      "video": "video/skzcode/야 우리 다 같이 힘을 모아서 드론을 부수자.webm",
+      "videoMp4": "video/skzcode/mp4/야 우리 다 같이 힘을 모아서 드론을 부수자.mp4",
+      "korean": "야 우리 다 같이 힘을 모아서 드론을 부수자",
+      "russian": "Эй, давайте все вместе соберёмся и сломаем дрон",
+      "new": true,
+      "english": "Hey, let's all team up and smash the drone",
+      "timing": "09:14"
+    },
+    {
+      "video": "video/skzcode/야 하나 많이 주웠어.webm",
+      "videoMp4": "video/skzcode/mp4/야 하나 많이 주웠어.mp4",
+      "korean": "야 하나 많이 주웠어?",
+      "russian": "Эй, много насобирал?",
+      "new": true,
+      "english": "Hey, did you pick up a lot?",
+      "timing": "10:08"
+    },
+    {
+      "video": "video/skzcode/마지막까지 쫓아가야 돼요.webm",
+      "videoMp4": "video/skzcode/mp4/마지막까지 쫓아가야 돼요.mp4",
+      "korean": "마지막까지 쫓아가야 돼요.",
+      "russian": "Надо гнаться до самого конца.",
+      "new": true,
+      "english": "You have to chase it till the very end.",
+      "timing": "10:13"
+    },
+    {
+      "video": "video/skzcode/드론 격추시킬거에요.webm",
+      "videoMp4": "video/skzcode/mp4/드론 격추시킬거에요.mp4",
+      "korean": "드론 격추시킬거에요",
+      "russian": "Я дрон собью",
+      "new": true,
+      "english": "I'm going to shoot down the drone",
+      "timing": "10:54",
+      "note": "написано 거에요 — разбирать как -ㄹ 거예요"
+    },
+    {
+      "video": "video/skzcode/아 너무 힘들잖아요.webm",
+      "videoMp4": "video/skzcode/mp4/아 너무 힘들잖아요.mp4",
+      "korean": "아 너무 힘들잖아요!",
+      "russian": "Ну это же слишком тяжело!",
+      "new": true,
+      "english": "Come on, this is way too hard!",
+      "timing": "11:26"
+    },
+    {
+      "video": "video/skzcode/똥_개 훈련 시키나.webm",
+      "videoMp4": "video/skzcode/mp4/똥_개 훈련 시키나.mp4",
+      "korean": "똥!개 훈련 시키나!",
+      "russian": "Нас что, как собак дрессируют?!",
+      "new": true,
+      "english": "Are you training us like dogs?!",
+      "timing": "11:31",
+      "note": "똥개 훈련 — идиома «дрессировка дворняги»: гонять людей туда-сюда без толку"
+    },
+    {
+      "video": "video/skzcode/아 너무 힘들게 만든 거 아니에요.webm",
+      "videoMp4": "video/skzcode/mp4/아 너무 힘들게 만든 거 아니에요.mp4",
+      "korean": "아 너무 힘들게 만든 거 아니에요?",
+      "russian": "Вы не слишком сложно это сделали?",
+      "new": true,
+      "english": "Didn't you make this way too hard?",
+      "timing": "11:35"
+    },
+    {
+      "video": "video/skzcode/드론 여기_ 드론 여기.webm",
+      "videoMp4": "video/skzcode/mp4/드론 여기_ 드론 여기.mp4",
+      "korean": "드론 여기! 드론 여기!",
+      "russian": "Дрон, сюда! Дрон, сюда!",
+      "new": true,
+      "english": "Drone, over here! Drone, over here!",
+      "timing": "12:09"
+    },
+    {
+      "video": "video/skzcode/아_ 살려줘.webm",
+      "videoMp4": "video/skzcode/mp4/아_ 살려줘.mp4",
+      "korean": "아! 살려줘!",
+      "russian": "А! Спасите!",
+      "new": true,
+      "english": "Ah! Help me!",
+      "timing": "12:31"
+    },
+    {
+      "video": "video/skzcode/어 뭐야_ 뭐야.webm",
+      "videoMp4": "video/skzcode/mp4/어 뭐야_ 뭐야.mp4",
+      "korean": "어 뭐야! 뭐야!",
+      "russian": "О, что это?! Что это?!",
+      "new": true,
+      "english": "Whoa, what is it?! What?!",
+      "timing": "13:19"
+    }
+  ],
+  "b5": [
+    {
+      "drama": "SKZ CODE",
+      "episode": "71",
+      "video": "video/skzcode/야 저 뭐 하나 잘 떨어지긴 했는데.webm",
+      "videoMp4": "video/skzcode/mp4/야 저 뭐 하나 잘 떨어지긴 했는데.mp4",
+      "korean": "야 저 뭐 하나 잘 떨어지긴 했는데?",
+      "russian": "Эй, вон там что-то вроде удачно упало?",
+      "new": true,
+      "english": "Hey, something did land nicely over there, didn't it?",
+      "timing": "13:32",
+      "isNew": true
+    },
+    {
+      "video": "video/skzcode/아 미끄러워.webm",
+      "videoMp4": "video/skzcode/mp4/아 미끄러워.mp4",
+      "korean": "아 미끄러워!",
+      "russian": "Ай, скользко!",
+      "new": true,
+      "english": "Ah, it's slippery!",
+      "timing": "14:21"
+    },
+    {
+      "video": "video/skzcode/감독님 이쪽이야.webm",
+      "videoMp4": "video/skzcode/mp4/감독님 이쪽이야.mp4",
+      "korean": "감독님 이쪽이야!",
+      "russian": "Режиссёр, сюда!",
+      "new": true,
+      "english": "Director, this way!",
+      "timing": "14:26"
+    },
+    {
+      "video": "video/skzcode/이쪽이요_ 이쪽_ 이쪽_ 그쵸.webm",
+      "videoMp4": "video/skzcode/mp4/이쪽이요_ 이쪽_ 이쪽_ 그쵸.mp4",
+      "korean": "이쪽이요! 이쪽! 이쪽! 그쵸!",
+      "russian": "Сюда! Сюда! Сюда! Правда же!",
+      "new": true,
+      "english": "This way! This way! This way! Right?!",
+      "timing": "14:41"
+    },
+    {
+      "video": "video/skzcode/잡고 싶어.webm",
+      "videoMp4": "video/skzcode/mp4/잡고 싶어.mp4",
+      "korean": "잡고 싶어!",
+      "russian": "Хочу поймать!",
+      "new": true,
+      "english": "I want to catch it!",
+      "timing": "14:49"
+    },
+    {
+      "video": "video/skzcode/안 돼_ 안 돼.webm",
+      "videoMp4": "video/skzcode/mp4/안 돼_ 안 돼.mp4",
+      "korean": "안 돼! 안 돼!",
+      "russian": "Нет! Нет!",
+      "new": true,
+      "english": "No! No!",
+      "timing": "16:16"
+    },
+    {
+      "video": "video/skzcode/안 돼.webm",
+      "videoMp4": "video/skzcode/mp4/안 돼.mp4",
+      "korean": "안 돼!",
+      "russian": "Нет!",
+      "new": true,
+      "english": "No!",
+      "timing": "16:53"
+    },
+    {
+      "video": "video/skzcode/끝내 이 미친 사람들아 끝내라고.webm",
+      "videoMp4": "video/skzcode/mp4/끝내 이 미친 사람들아 끝내라고.mp4",
+      "korean": "끝내 이 미친 사람들아 끝내라고",
+      "russian": "Заканчивайте, психи, заканчивайте, говорю!",
+      "new": true,
+      "english": "End it, you crazy people, I said end it!",
+      "timing": "17:37"
+    },
+    {
+      "video": "video/skzcode/해봤어요.webm",
+      "videoMp4": "video/skzcode/mp4/해봤어요.mp4",
+      "korean": "해봤어요!",
+      "russian": "Я пробовал!",
+      "new": true,
+      "english": "I tried it!",
+      "timing": "17:42"
+    },
+    {
+      "video": "video/skzcode/야 이거 뭔 게임이야_ 누가 이거 만들었어.webm",
+      "videoMp4": "video/skzcode/mp4/야 이거 뭔 게임이야_ 누가 이거 만들었어.mp4",
+      "korean": "야 이거 뭔 게임이야? 누가 이거 만들었어?",
+      "russian": "Слушай, это что за игра? Кто это придумал?",
+      "new": true,
+      "english": "Hey, what kind of game is this? Who made this?",
+      "timing": "17:49"
+    },
+    {
+      "video": "video/skzcode/8_ 9_ 10개.webm",
+      "videoMp4": "video/skzcode/mp4/8_ 9_ 10개.mp4",
+      "korean": "8, 9, 10개!",
+      "russian": "Восемь, девять, десять штук!",
+      "new": true,
+      "english": "Eight, nine, ten!",
+      "timing": "18:09",
+      "note": "числа читаются по-корейски: 여덟, 아홉, 열 개"
+    },
+    {
+      "video": "video/skzcode/눈 감고 달려오냐고 뭐 반칙이지.webm",
+      "videoMp4": "video/skzcode/mp4/눈 감고 달려오냐고 뭐 반칙이지.mp4",
+      "korean": "눈 감고 달려오냐고 뭐 반칙이지",
+      "russian": "Ты что, с закрытыми глазами несёшься? Ну это нарушение",
+      "new": true,
+      "english": "Are you running with your eyes closed? That's a foul",
+      "timing": "18:38"
+    },
+    {
+      "video": "video/skzcode/야 달려왔어 럭비인 줄 알았어.webm",
+      "videoMp4": "video/skzcode/mp4/야 달려왔어 럭비인 줄 알았어.mp4",
+      "korean": "야 달려왔어 럭비인 줄 알았어",
+      "russian": "Эй, он как разбежался — я думал, это регби",
+      "new": true,
+      "english": "Hey, he came charging — I thought it was rugby",
+      "timing": "18:46"
+    },
+    {
+      "video": "video/skzcode/완벽하네 그냥.webm",
+      "videoMp4": "video/skzcode/mp4/완벽하네 그냥.mp4",
+      "korean": "완벽하네 그냥",
+      "russian": "Просто идеально",
+      "new": true,
+      "english": "Just perfect",
+      "timing": "19:07"
+    },
+    {
+      "video": "video/skzcode/말했잖아 여러분.webm",
+      "videoMp4": "video/skzcode/mp4/말했잖아 여러분.mp4",
+      "korean": "말했잖아 여러분!",
+      "russian": "Я же говорил, народ!",
+      "new": true,
+      "english": "I told you, guys!",
+      "timing": "19:09"
+    },
+    {
+      "video": "video/skzcode/그냥 바로 이겨버렸어.webm",
+      "videoMp4": "video/skzcode/mp4/그냥 바로 이겨버렸어.mp4",
+      "korean": "그냥 바로 이겨버렸어",
+      "russian": "Взял и сразу выиграл",
+      "new": true,
+      "english": "Just won it right away",
+      "timing": "19:26"
+    },
+    {
+      "video": "video/skzcode/하나_ 둘_ 셋.webm",
+      "videoMp4": "video/skzcode/mp4/하나_ 둘_ 셋.mp4",
+      "korean": "하나, 둘, 셋!",
+      "russian": "Раз, два, три!",
+      "new": true,
+      "english": "One, two, three!",
+      "timing": "19:40"
+    },
+    {
+      "video": "video/skzcode/순간적으로 장갑을 보는 센스가 필요해.webm",
+      "videoMp4": "video/skzcode/mp4/순간적으로 장갑을 보는 센스가 필요해.mp4",
+      "korean": "순간적으로 장갑을 보는 센스가 필요해",
+      "russian": "Нужно чутьё, чтобы мгновенно глянуть на перчатки",
+      "new": true,
+      "english": "You need the instinct to glance at the gloves in a split second",
+      "timing": "19:48"
+    },
+    {
+      "video": "video/skzcode/출발_ 야 출발.webm",
+      "videoMp4": "video/skzcode/mp4/출발_ 야 출발.mp4",
+      "korean": "출발! 야 출발!",
+      "russian": "Старт! Эй, старт!",
+      "new": true,
+      "english": "Go! Hey, go!",
+      "timing": "20:02"
+    },
+    {
+      "video": "video/skzcode/이거 흑백 요리사 나와도 될 것 같은데.webm",
+      "videoMp4": "video/skzcode/mp4/이거 흑백 요리사 나와도 될 것 같은데.mp4",
+      "korean": "이거 흑백 요리사 나와도 될 것 같은데",
+      "russian": "С таким хоть на шоу «Чёрно-белый шеф» иди",
+      "new": true,
+      "english": "This could totally be on Culinary Class Wars",
+      "timing": "21:08",
+      "note": "흑백요리사 — кулинарное шоу Netflix (англ. Culinary Class Wars)"
+    },
+    {
+      "video": "video/skzcode/어묵을 말이죠.webm",
+      "videoMp4": "video/skzcode/mp4/어묵을 말이죠.mp4",
+      "korean": "어묵을 말이죠",
+      "russian": "Значит, рыбную котлетку…",
+      "new": true,
+      "english": "So, the fish cake…",
+      "timing": "21:47"
+    },
+    {
+      "video": "video/skzcode/새우탕에 넣어 먹어볼 거예요.webm",
+      "videoMp4": "video/skzcode/mp4/새우탕에 넣어 먹어볼 거예요.mp4",
+      "korean": "새우탕에 넣어 먹어볼 거예요.",
+      "russian": "Положу в креветочный рамён и попробую.",
+      "new": true,
+      "english": "I'm going to put it in the shrimp ramyeon and try it.",
+      "timing": "21:49",
+      "note": "새우탕 — креветочный рамён в стакане (새우탕 큰사발)"
+    },
+    {
+      "video": "video/skzcode/아 일단 나도 라면 하나 먹어야겠다.webm",
+      "videoMp4": "video/skzcode/mp4/아 일단 나도 라면 하나 먹어야겠다.mp4",
+      "korean": "아 일단 나도 라면 하나 먹어야겠다",
+      "russian": "Так, мне тоже надо съесть рамён",
+      "new": true,
+      "english": "Okay, I should have a ramyeon too",
+      "timing": "21:54"
+    },
+    {
+      "video": "video/skzcode/물 담고 내려오는 거 누가 1등 했어요.webm",
+      "videoMp4": "video/skzcode/mp4/물 담고 내려오는 거 누가 1등 했어요.mp4",
+      "korean": "물 담고 내려오는 거 누가 1등 했어요?",
+      "russian": "Кто первым спустился с водой?",
+      "new": true,
+      "english": "Who came first carrying the water down?",
+      "timing": "22:23",
+      "note": "1등 читается 일등"
+    },
+    {
+      "video": "video/skzcode/아_ 아_ 불안해 불안해 불안해.webm",
+      "videoMp4": "video/skzcode/mp4/아_ 아_ 불안해 불안해 불안해.mp4",
+      "korean": "아! 아! 불안해 불안해 불안해!",
+      "russian": "А! А! Страшно, страшно, страшно!",
+      "new": true,
+      "english": "Ah! Ah! I'm nervous, nervous, nervous!",
+      "timing": "22:40"
+    },
+    {
+      "video": "video/skzcode/와 드디어.webm",
+      "videoMp4": "video/skzcode/mp4/와 드디어.mp4",
+      "korean": "와 드디어!",
+      "russian": "Ура, наконец-то!",
+      "new": true,
+      "english": "Wow, finally!",
+      "timing": "23:00"
+    }
+  ]
 }
