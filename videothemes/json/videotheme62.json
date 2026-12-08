@@ -1,0 +1,744 @@
+{
+  "isSong": true,
+  "isNewSong": true,
+  "karaoke": {
+    "clip": "video/runit/Stray Kids - RUN IT MV.webm",
+    "clipMp4": "video/runit/mp4/Stray Kids - RUN IT MV.mp4",
+    "lyrics": [
+      {
+        "t": 14.62,
+        "korean": "Ain't no limit, never running out",
+        "russian": "Нам нет предела, и запал не кончается",
+        "english": "Ain't no limit, never running out"
+      },
+      {
+        "t": 18.02,
+        "korean": "Everywhere we go, another win, another day",
+        "russian": "Куда бы мы ни шли — новая победа, новый день",
+        "english": "Everywhere we go, another win, another day"
+      },
+      {
+        "t": 21.39,
+        "korean": "Yeah, we shining with the lights out",
+        "russian": "Да, мы сияем, даже когда свет погас",
+        "english": "Yeah, we shining with the lights out"
+      },
+      {
+        "t": 24.79,
+        "korean": "Even in the dark, we find a way to make a way",
+        "russian": "Даже в темноте мы найдём, как проложить путь",
+        "english": "Even in the dark, we find a way to make a way"
+      },
+      {
+        "t": 27.96,
+        "korean": "All my life, I've been fighting this and fighting that",
+        "russian": "Всю жизнь я бьюсь то с одним, то с другим",
+        "english": "All my life, I've been fighting this and fighting that"
+      },
+      {
+        "t": 31.1,
+        "korean": "시련 속에서도 계속",
+        "russian": "И даже сквозь испытания — вперёд",
+        "english": "Even through the trials, I keep going"
+      },
+      {
+        "t": 34.55,
+        "korean": "Oh, this time I ain't looking back, I won't collapse",
+        "russian": "О, в этот раз я не оглянусь и не сломаюсь",
+        "english": "Oh, this time I ain't looking back, I won't collapse"
+      },
+      {
+        "t": 37.9,
+        "korean": "Head high right now we go, oh, oh, oh",
+        "russian": "Голову выше — идём прямо сейчас, о-о-о",
+        "english": "Head high right now we go, oh, oh, oh"
+      },
+      {
+        "t": 41.27,
+        "korean": "Woah, run it everywhere all around the world",
+        "russian": "Воу, рулим везде, по всему миру",
+        "english": "Woah, run it everywhere all around the world"
+      },
+      {
+        "t": 47.87,
+        "korean": "Woah, run it everywhere all around the world",
+        "russian": "Воу, рулим везде, по всему миру",
+        "english": "Woah, run it everywhere all around the world"
+      },
+      {
+        "t": 55.2,
+        "korean": "It's another day, coming on the way",
+        "russian": "Вот и новый день, он уже в пути",
+        "english": "It's another day, coming on the way"
+      },
+      {
+        "t": 58.56,
+        "korean": "Build another city, run it day and night",
+        "russian": "Строим новый город и рулим им день и ночь",
+        "english": "Build another city, run it day and night"
+      },
+      {
+        "t": 61.98,
+        "korean": "Live another day, yeah, we on the way",
+        "russian": "Живём ещё один день, да, мы в пути",
+        "english": "Live another day, yeah, we on the way"
+      },
+      {
+        "t": 65.27,
+        "korean": "All around the world, we'll run it day and night",
+        "russian": "По всему миру будем рулить день и ночь",
+        "english": "All around the world, we'll run it day and night"
+      },
+      {
+        "t": 73.44,
+        "korean": "Run it day and night",
+        "russian": "Рулим день и ночь",
+        "english": "Run it day and night"
+      },
+      {
+        "t": 81.44,
+        "korean": "Gotta be me, yeah, 멈춤 없이 올려 내 speed",
+        "russian": "Я должен быть собой, да, без остановки набираю скорость",
+        "english": "Gotta be me, yeah, pushing up my speed without stopping"
+      },
+      {
+        "t": 84.51,
+        "korean": "수많은 화살에 떠 miss, unstoppable beast",
+        "russian": "Тысячи стрел — и все мимо, я неудержимый зверь",
+        "english": "Countless arrows, all a miss, unstoppable beast"
+      },
+      {
+        "t": 87.48,
+        "korean": "이 영광에 취하지 않아 더 많은 걸 원해, 성취해내 더 높은 dream",
+        "russian": "Я не пьянею от этой славы, хочу большего — добиваюсь мечты ещё выше",
+        "english": "I don't get drunk on this glory, I want more, I reach an even higher dream"
+      },
+      {
+        "t": 91.06,
+        "korean": "하나씩 올리고 편하게 lean, 내가 하는 건 오직 하나 win, win, you're gonna see",
+        "russian": "Поднимаюсь шаг за шагом и спокойно откидываюсь, я делаю только одно — побеждаю, побеждаю, вот увидишь",
+        "english": "Stacking it up one by one and leaning back easy, I only do one thing — win, win, you're gonna see"
+      },
+      {
+        "t": 97.01,
+        "korean": "좌절보다 이겨 내는 게 easy",
+        "russian": "Пробиться мне проще, чем опустить руки",
+        "english": "Pushing through is easier than giving up"
+      },
+      {
+        "t": 99.14,
+        "korean": "Ooh, 고난과 역경이 trained me, feel me?",
+        "russian": "У-у, трудности и невзгоды меня закалили, чувствуешь?",
+        "english": "Ooh, hardship and adversity trained me, feel me?"
+      },
+      {
+        "t": 103.22,
+        "korean": "전부 다 챙겨 그 많은 포부 전부 쟁취",
+        "russian": "Забираю всё — все свои амбиции до одной воплощаю",
+        "english": "I take it all, every single ambition — I win them all"
+      },
+      {
+        "t": 105.75,
+        "korean": "Again and again, 여태까지 그래왔던 것처럼 we're gonna make it",
+        "russian": "Снова и снова, как и всегда до этого, мы сделаем это",
+        "english": "Again and again, just like we always have, we're gonna make it"
+      },
+      {
+        "t": 108.96,
+        "korean": "All my life, I've been fighting this and fighting that",
+        "russian": "Всю жизнь я бьюсь то с одним, то с другим",
+        "english": "All my life, I've been fighting this and fighting that"
+      },
+      {
+        "t": 112.23,
+        "korean": "시련 속에서도 계속",
+        "russian": "И даже сквозь испытания — вперёд",
+        "english": "Even through the trials, I keep going"
+      },
+      {
+        "t": 115.69,
+        "korean": "Oh, this time I ain't looking back, I won't collapse",
+        "russian": "О, в этот раз я не оглянусь и не сломаюсь",
+        "english": "Oh, this time I ain't looking back, I won't collapse"
+      },
+      {
+        "t": 119.01,
+        "korean": "Head high right now we go, oh, oh, oh",
+        "russian": "Голову выше — идём прямо сейчас, о-о-о",
+        "english": "Head high right now we go, oh, oh, oh"
+      },
+      {
+        "t": 122.42,
+        "korean": "Woah, run it everywhere all around the world",
+        "russian": "Воу, рулим везде, по всему миру",
+        "english": "Woah, run it everywhere all around the world"
+      },
+      {
+        "t": 129.02,
+        "korean": "Woah, run it everywhere all around the world",
+        "russian": "Воу, рулим везде, по всему миру",
+        "english": "Woah, run it everywhere all around the world"
+      },
+      {
+        "t": 136.35,
+        "korean": "It's another day, coming on the way",
+        "russian": "Вот и новый день, он уже в пути",
+        "english": "It's another day, coming on the way"
+      },
+      {
+        "t": 139.72,
+        "korean": "Build another city, run it day and night",
+        "russian": "Строим новый город и рулим им день и ночь",
+        "english": "Build another city, run it day and night"
+      },
+      {
+        "t": 143.08,
+        "korean": "Live another day, yeah, we on the way",
+        "russian": "Живём ещё один день, да, мы в пути",
+        "english": "Live another day, yeah, we on the way"
+      },
+      {
+        "t": 146.47,
+        "korean": "All around the world",
+        "russian": "По всему миру",
+        "english": "All around the world"
+      },
+      {
+        "t": 148.21,
+        "korean": "Oh, I'll never give up, I'm just gonna stand up",
+        "russian": "О, я никогда не сдамся, я просто встану",
+        "english": "Oh, I'll never give up, I'm just gonna stand up"
+      },
+      {
+        "t": 151.74,
+        "korean": "I'm putting my hands up, 저 하늘 향해서",
+        "russian": "Я поднимаю руки — туда, к небу",
+        "english": "I'm putting my hands up toward that sky"
+      },
+      {
+        "t": 155.15,
+        "korean": "We're rising, no fade-out, across the world, spread out",
+        "russian": "Мы взлетаем и не угасаем, разлетаемся по всему миру",
+        "english": "We're rising, no fade-out, across the world, spread out"
+      },
+      {
+        "t": 158.54,
+        "korean": "If you feel it, hands up, 저 하늘 향해서",
+        "russian": "Если чувствуешь — руки вверх, туда, к небу",
+        "english": "If you feel it, hands up toward that sky"
+      },
+      {
+        "t": 162.54,
+        "korean": "Woah, run it everywhere all around the world",
+        "russian": "Воу, рулим везде, по всему миру",
+        "english": "Woah, run it everywhere all around the world"
+      },
+      {
+        "t": 169.63,
+        "korean": "Woah, run it everywhere all around the world",
+        "russian": "Воу, рулим везде, по всему миру",
+        "english": "Woah, run it everywhere all around the world"
+      },
+      {
+        "t": 176.18,
+        "korean": "작은 방 시작 sound leaking through my phones",
+        "russian": "Начинали в маленькой комнате, звук сочился из наушников",
+        "english": "Started in a small room, sound leaking through my phones"
+      },
+      {
+        "t": 178.41,
+        "korean": "Dreams on repeat, building up my throne",
+        "russian": "Мечты на повторе, строю свой трон",
+        "english": "Dreams on repeat, building up my throne"
+      },
+      {
+        "t": 180.18,
+        "korean": "From Seoul to the world, now they know",
+        "russian": "Из Сеула на весь мир — теперь о нас знают",
+        "english": "From Seoul to the world, now they know"
+      },
+      {
+        "t": 181.88,
+        "korean": "My zone, we're never alone",
+        "russian": "Это моя территория, мы никогда не одни",
+        "english": "My zone, we're never alone"
+      },
+      {
+        "t": 183.49,
+        "korean": "이 순간이 proof we made it",
+        "russian": "Этот момент — доказательство, что мы смогли",
+        "english": "This moment is proof we made it"
+      },
+      {
+        "t": 185.12,
+        "korean": "Long nights waited never faded",
+        "russian": "Долгие ночи ожидания — и мы не угасли",
+        "english": "Long nights waited never faded"
+      },
+      {
+        "t": 186.67,
+        "korean": "All that pain, yeah, I paid it",
+        "russian": "Вся эта боль — да, я заплатил свою цену",
+        "english": "All that pain, yeah, I paid it"
+      },
+      {
+        "t": 188.37,
+        "korean": "흘렸던 피눈물 I saved it",
+        "russian": "Кровавые слёзы, что я пролил, — я их сберёг",
+        "english": "The tears of blood I shed — I saved them"
+      },
+      {
+        "t": 190.03,
+        "korean": "우리 발걸음 맞춰 더 빨라지고 강해지는 그들의 심장 박동 소리",
+        "russian": "В такт нашим шагам их сердца бьются всё быстрее и сильнее",
+        "english": "In step with us, the sound of their heartbeat getting faster and stronger"
+      },
+      {
+        "t": 193.49,
+        "korean": "That's our motivation, 멈출 수 없지, until we're chasing victory",
+        "russian": "Это наша мотивация, нам не остановиться, пока гонимся за победой",
+        "english": "That's our motivation, we can't stop, until we're chasing victory"
+      },
+      {
+        "t": 196.91,
+        "korean": "우리 이야긴 남겨질 history",
+        "russian": "Наша история войдёт в историю",
+        "english": "Our story will be left behind as history"
+      },
+      {
+        "t": 198.5,
+        "korean": "흥얼거리던 멜로딘 symphony",
+        "russian": "Мелодия, что мы напевали, — теперь симфония",
+        "english": "The melody we used to hum is now a symphony"
+      },
+      {
+        "t": 200.25,
+        "korean": "우릴 부르는 소리가 들려와 더 넓어진 세상에 뛰어들지",
+        "russian": "Слышу, как нас зовут, — и мы ныряем в мир, что стал шире",
+        "english": "I hear the sound calling us, and we dive into a wider world"
+      }
+    ]
+  },
+  "b1": [
+    {
+      "video": "video/runit/Ain_t no limit_ never running out.webm",
+      "videoMp4": "video/runit/mp4/Ain_t no limit_ never running out.mp4",
+      "korean": "Ain't no limit, never running out",
+      "russian": "Нам нет предела, и запал не кончается",
+      "new": true,
+      "english": "Ain't no limit, never running out"
+    },
+    {
+      "video": "video/runit/Everywhere we go_ another win_ another day.webm",
+      "videoMp4": "video/runit/mp4/Everywhere we go_ another win_ another day.mp4",
+      "korean": "Everywhere we go, another win, another day",
+      "russian": "Куда бы мы ни шли — новая победа, новый день",
+      "new": true,
+      "english": "Everywhere we go, another win, another day"
+    },
+    {
+      "video": "video/runit/Yeah_ we shining with the lights out.webm",
+      "videoMp4": "video/runit/mp4/Yeah_ we shining with the lights out.mp4",
+      "korean": "Yeah, we shining with the lights out",
+      "russian": "Да, мы сияем, даже когда свет погас",
+      "new": true,
+      "english": "Yeah, we shining with the lights out"
+    },
+    {
+      "video": "video/runit/Even in the dark_ we find a way to make a way.webm",
+      "videoMp4": "video/runit/mp4/Even in the dark_ we find a way to make a way.mp4",
+      "korean": "Even in the dark, we find a way to make a way",
+      "russian": "Даже в темноте мы найдём, как проложить путь",
+      "new": true,
+      "english": "Even in the dark, we find a way to make a way"
+    },
+    {
+      "video": "video/runit/All my life_ I_ve been fighting this and fighting that.webm",
+      "videoMp4": "video/runit/mp4/All my life_ I_ve been fighting this and fighting that.mp4",
+      "korean": "All my life, I've been fighting this and fighting that",
+      "russian": "Всю жизнь я бьюсь то с одним, то с другим",
+      "new": true,
+      "english": "All my life, I've been fighting this and fighting that"
+    },
+    {
+      "video": "video/runit/시련 속에서도 계속.webm",
+      "videoMp4": "video/runit/mp4/시련 속에서도 계속.mp4",
+      "korean": "시련 속에서도 계속",
+      "russian": "И даже сквозь испытания — вперёд",
+      "new": true,
+      "english": "Even through the trials, I keep going"
+    },
+    {
+      "video": "video/runit/Oh_ this time I ain_t looking back_ I won_t collapse.webm",
+      "videoMp4": "video/runit/mp4/Oh_ this time I ain_t looking back_ I won_t collapse.mp4",
+      "korean": "Oh, this time I ain't looking back, I won't collapse",
+      "russian": "О, в этот раз я не оглянусь и не сломаюсь",
+      "new": true,
+      "english": "Oh, this time I ain't looking back, I won't collapse"
+    },
+    {
+      "video": "video/runit/Head high right now we go_ oh_ oh_ oh.webm",
+      "videoMp4": "video/runit/mp4/Head high right now we go_ oh_ oh_ oh.mp4",
+      "korean": "Head high right now we go, oh, oh, oh",
+      "russian": "Голову выше — идём прямо сейчас, о-о-о",
+      "new": true,
+      "english": "Head high right now we go, oh, oh, oh"
+    },
+    {
+      "video": "video/runit/Woah_ run it everywhere all around the world.webm",
+      "videoMp4": "video/runit/mp4/Woah_ run it everywhere all around the world.mp4",
+      "korean": "Woah, run it everywhere all around the world",
+      "russian": "Воу, рулим везде, по всему миру",
+      "new": true,
+      "english": "Woah, run it everywhere all around the world"
+    },
+    {
+      "video": "video/runit/Woah_ run it everywhere all around the world_1.webm",
+      "videoMp4": "video/runit/mp4/Woah_ run it everywhere all around the world_1.mp4",
+      "korean": "Woah, run it everywhere all around the world",
+      "russian": "Воу, рулим везде, по всему миру",
+      "new": true,
+      "english": "Woah, run it everywhere all around the world"
+    },
+    {
+      "video": "video/runit/It_s another day_ coming on the way.webm",
+      "videoMp4": "video/runit/mp4/It_s another day_ coming on the way.mp4",
+      "korean": "It's another day, coming on the way",
+      "russian": "Вот и новый день, он уже в пути",
+      "new": true,
+      "english": "It's another day, coming on the way"
+    },
+    {
+      "video": "video/runit/Build another city_ run it day and night.webm",
+      "videoMp4": "video/runit/mp4/Build another city_ run it day and night.mp4",
+      "korean": "Build another city, run it day and night",
+      "russian": "Строим новый город и рулим им день и ночь",
+      "new": true,
+      "english": "Build another city, run it day and night"
+    },
+    {
+      "video": "video/runit/Live another day_ yeah_ we on the way.webm",
+      "videoMp4": "video/runit/mp4/Live another day_ yeah_ we on the way.mp4",
+      "korean": "Live another day, yeah, we on the way",
+      "russian": "Живём ещё один день, да, мы в пути",
+      "new": true,
+      "english": "Live another day, yeah, we on the way"
+    },
+    {
+      "video": "video/runit/All around the world_ we_ll run it day and night.webm",
+      "videoMp4": "video/runit/mp4/All around the world_ we_ll run it day and night.mp4",
+      "korean": "All around the world, we'll run it day and night",
+      "russian": "По всему миру будем рулить день и ночь",
+      "new": true,
+      "english": "All around the world, we'll run it day and night"
+    },
+    {
+      "video": "video/runit/Run it day and night.webm",
+      "videoMp4": "video/runit/mp4/Run it day and night.mp4",
+      "korean": "Run it day and night",
+      "russian": "Рулим день и ночь",
+      "new": true,
+      "english": "Run it day and night"
+    },
+    {
+      "video": "video/runit/Gotta be me_ yeah_ 멈춤 없이 올려 내 speed.webm",
+      "videoMp4": "video/runit/mp4/Gotta be me_ yeah_ 멈춤 없이 올려 내 speed.mp4",
+      "korean": "Gotta be me, yeah, 멈춤 없이 올려 내 speed",
+      "russian": "Я должен быть собой, да, без остановки набираю скорость",
+      "new": true,
+      "english": "Gotta be me, yeah, pushing up my speed without stopping"
+    },
+    {
+      "video": "video/runit/수많은 화살에 떠 miss_ unstoppable beast.webm",
+      "videoMp4": "video/runit/mp4/수많은 화살에 떠 miss_ unstoppable beast.mp4",
+      "korean": "수많은 화살에 떠 miss, unstoppable beast",
+      "russian": "Тысячи стрел — и все мимо, я неудержимый зверь",
+      "new": true,
+      "english": "Countless arrows, all a miss, unstoppable beast"
+    },
+    {
+      "video": "video/runit/이 영광에 취하지 않아 더 많은 걸 원해_ 성취해내 더 높은 dream.webm",
+      "videoMp4": "video/runit/mp4/이 영광에 취하지 않아 더 많은 걸 원해_ 성취해내 더 높은 dream.mp4",
+      "korean": "이 영광에 취하지 않아 더 많은 걸 원해, 성취해내 더 높은 dream",
+      "russian": "Я не пьянею от этой славы, хочу большего — добиваюсь мечты ещё выше",
+      "new": true,
+      "english": "I don't get drunk on this glory, I want more, I reach an even higher dream"
+    },
+    {
+      "video": "video/runit/하나씩 올리고 편하게 lean_ 내가 하는 건 오직 하나 win_ win_ you_re gonna see.webm",
+      "videoMp4": "video/runit/mp4/하나씩 올리고 편하게 lean_ 내가 하는 건 오직 하나 win_ win_ you_re gonna see.mp4",
+      "korean": "하나씩 올리고 편하게 lean, 내가 하는 건 오직 하나 win, win, you're gonna see",
+      "russian": "Поднимаюсь шаг за шагом и спокойно откидываюсь, я делаю только одно — побеждаю, побеждаю, вот увидишь",
+      "new": true,
+      "english": "Stacking it up one by one and leaning back easy, I only do one thing — win, win, you're gonna see"
+    },
+    {
+      "video": "video/runit/좌절보다 이겨 내는 게 easy.webm",
+      "videoMp4": "video/runit/mp4/좌절보다 이겨 내는 게 easy.mp4",
+      "korean": "좌절보다 이겨 내는 게 easy",
+      "russian": "Пробиться мне проще, чем опустить руки",
+      "new": true,
+      "english": "Pushing through is easier than giving up"
+    },
+    {
+      "video": "video/runit/Ooh_ 고난과 역경이 trained me_ feel me.webm",
+      "videoMp4": "video/runit/mp4/Ooh_ 고난과 역경이 trained me_ feel me.mp4",
+      "korean": "Ooh, 고난과 역경이 trained me, feel me?",
+      "russian": "У-у, трудности и невзгоды меня закалили, чувствуешь?",
+      "new": true,
+      "english": "Ooh, hardship and adversity trained me, feel me?"
+    },
+    {
+      "video": "video/runit/전부 다 챙겨 그 많은 포부 전부 쟁취.webm",
+      "videoMp4": "video/runit/mp4/전부 다 챙겨 그 많은 포부 전부 쟁취.mp4",
+      "korean": "전부 다 챙겨 그 많은 포부 전부 쟁취",
+      "russian": "Забираю всё — все свои амбиции до одной воплощаю",
+      "new": true,
+      "english": "I take it all, every single ambition — I win them all"
+    },
+    {
+      "video": "video/runit/Again and again_ 여태까지 그래왔던 것처럼 we_re gonna make it.webm",
+      "videoMp4": "video/runit/mp4/Again and again_ 여태까지 그래왔던 것처럼 we_re gonna make it.mp4",
+      "korean": "Again and again, 여태까지 그래왔던 것처럼 we're gonna make it",
+      "russian": "Снова и снова, как и всегда до этого, мы сделаем это",
+      "new": true,
+      "english": "Again and again, just like we always have, we're gonna make it"
+    },
+    {
+      "video": "video/runit/All my life_ I_ve been fighting this and fighting that_1.webm",
+      "videoMp4": "video/runit/mp4/All my life_ I_ve been fighting this and fighting that_1.mp4",
+      "korean": "All my life, I've been fighting this and fighting that",
+      "russian": "Всю жизнь я бьюсь то с одним, то с другим",
+      "new": true,
+      "english": "All my life, I've been fighting this and fighting that"
+    },
+    {
+      "video": "video/runit/시련 속에서도 계속_1.webm",
+      "videoMp4": "video/runit/mp4/시련 속에서도 계속_1.mp4",
+      "korean": "시련 속에서도 계속",
+      "russian": "И даже сквозь испытания — вперёд",
+      "new": true,
+      "english": "Even through the trials, I keep going"
+    },
+    {
+      "video": "video/runit/Oh_ this time I ain_t looking back_ I won_t collapse_1.webm",
+      "videoMp4": "video/runit/mp4/Oh_ this time I ain_t looking back_ I won_t collapse_1.mp4",
+      "korean": "Oh, this time I ain't looking back, I won't collapse",
+      "russian": "О, в этот раз я не оглянусь и не сломаюсь",
+      "new": true,
+      "english": "Oh, this time I ain't looking back, I won't collapse"
+    },
+    {
+      "video": "video/runit/Head high right now we go_ oh_ oh_ oh_1.webm",
+      "videoMp4": "video/runit/mp4/Head high right now we go_ oh_ oh_ oh_1.mp4",
+      "korean": "Head high right now we go, oh, oh, oh",
+      "russian": "Голову выше — идём прямо сейчас, о-о-о",
+      "new": true,
+      "english": "Head high right now we go, oh, oh, oh"
+    },
+    {
+      "video": "video/runit/Woah_ run it everywhere all around the world_2.webm",
+      "videoMp4": "video/runit/mp4/Woah_ run it everywhere all around the world_2.mp4",
+      "korean": "Woah, run it everywhere all around the world",
+      "russian": "Воу, рулим везде, по всему миру",
+      "new": true,
+      "english": "Woah, run it everywhere all around the world"
+    },
+    {
+      "video": "video/runit/Woah_ run it everywhere all around the world_3.webm",
+      "videoMp4": "video/runit/mp4/Woah_ run it everywhere all around the world_3.mp4",
+      "korean": "Woah, run it everywhere all around the world",
+      "russian": "Воу, рулим везде, по всему миру",
+      "new": true,
+      "english": "Woah, run it everywhere all around the world"
+    },
+    {
+      "video": "video/runit/It_s another day_ coming on the way_1.webm",
+      "videoMp4": "video/runit/mp4/It_s another day_ coming on the way_1.mp4",
+      "korean": "It's another day, coming on the way",
+      "russian": "Вот и новый день, он уже в пути",
+      "new": true,
+      "english": "It's another day, coming on the way"
+    },
+    {
+      "video": "video/runit/Build another city_ run it day and night_1.webm",
+      "videoMp4": "video/runit/mp4/Build another city_ run it day and night_1.mp4",
+      "korean": "Build another city, run it day and night",
+      "russian": "Строим новый город и рулим им день и ночь",
+      "new": true,
+      "english": "Build another city, run it day and night"
+    },
+    {
+      "video": "video/runit/Live another day_ yeah_ we on the way_1.webm",
+      "videoMp4": "video/runit/mp4/Live another day_ yeah_ we on the way_1.mp4",
+      "korean": "Live another day, yeah, we on the way",
+      "russian": "Живём ещё один день, да, мы в пути",
+      "new": true,
+      "english": "Live another day, yeah, we on the way"
+    },
+    {
+      "video": "video/runit/All around the world.webm",
+      "videoMp4": "video/runit/mp4/All around the world.mp4",
+      "korean": "All around the world",
+      "russian": "По всему миру",
+      "new": true,
+      "english": "All around the world"
+    },
+    {
+      "video": "video/runit/Oh_ I_ll never give up_ I_m just gonna stand up.webm",
+      "videoMp4": "video/runit/mp4/Oh_ I_ll never give up_ I_m just gonna stand up.mp4",
+      "korean": "Oh, I'll never give up, I'm just gonna stand up",
+      "russian": "О, я никогда не сдамся, я просто встану",
+      "new": true,
+      "english": "Oh, I'll never give up, I'm just gonna stand up"
+    },
+    {
+      "video": "video/runit/I_m putting my hands up_ 저 하늘 향해서.webm",
+      "videoMp4": "video/runit/mp4/I_m putting my hands up_ 저 하늘 향해서.mp4",
+      "korean": "I'm putting my hands up, 저 하늘 향해서",
+      "russian": "Я поднимаю руки — туда, к небу",
+      "new": true,
+      "english": "I'm putting my hands up toward that sky"
+    },
+    {
+      "video": "video/runit/We_re rising_ no fade-out_ across the world_ spread out.webm",
+      "videoMp4": "video/runit/mp4/We_re rising_ no fade-out_ across the world_ spread out.mp4",
+      "korean": "We're rising, no fade-out, across the world, spread out",
+      "russian": "Мы взлетаем и не угасаем, разлетаемся по всему миру",
+      "new": true,
+      "english": "We're rising, no fade-out, across the world, spread out"
+    },
+    {
+      "video": "video/runit/If you feel it_ hands up_ 저 하늘 향해서.webm",
+      "videoMp4": "video/runit/mp4/If you feel it_ hands up_ 저 하늘 향해서.mp4",
+      "korean": "If you feel it, hands up, 저 하늘 향해서",
+      "russian": "Если чувствуешь — руки вверх, туда, к небу",
+      "new": true,
+      "english": "If you feel it, hands up toward that sky"
+    },
+    {
+      "video": "video/runit/Woah_ run it everywhere all around the world_4.webm",
+      "videoMp4": "video/runit/mp4/Woah_ run it everywhere all around the world_4.mp4",
+      "korean": "Woah, run it everywhere all around the world",
+      "russian": "Воу, рулим везде, по всему миру",
+      "new": true,
+      "english": "Woah, run it everywhere all around the world"
+    },
+    {
+      "video": "video/runit/Woah_ run it everywhere all around the world_5.webm",
+      "videoMp4": "video/runit/mp4/Woah_ run it everywhere all around the world_5.mp4",
+      "korean": "Woah, run it everywhere all around the world",
+      "russian": "Воу, рулим везде, по всему миру",
+      "new": true,
+      "english": "Woah, run it everywhere all around the world"
+    },
+    {
+      "video": "video/runit/작은 방 시작 sound leaking through my phones.webm",
+      "videoMp4": "video/runit/mp4/작은 방 시작 sound leaking through my phones.mp4",
+      "korean": "작은 방 시작 sound leaking through my phones",
+      "russian": "Начинали в маленькой комнате, звук сочился из наушников",
+      "new": true,
+      "english": "Started in a small room, sound leaking through my phones"
+    },
+    {
+      "video": "video/runit/Dreams on repeat_ building up my throne.webm",
+      "videoMp4": "video/runit/mp4/Dreams on repeat_ building up my throne.mp4",
+      "korean": "Dreams on repeat, building up my throne",
+      "russian": "Мечты на повторе, строю свой трон",
+      "new": true,
+      "english": "Dreams on repeat, building up my throne"
+    },
+    {
+      "video": "video/runit/From Seoul to the world_ now they know.webm",
+      "videoMp4": "video/runit/mp4/From Seoul to the world_ now they know.mp4",
+      "korean": "From Seoul to the world, now they know",
+      "russian": "Из Сеула на весь мир — теперь о нас знают",
+      "new": true,
+      "english": "From Seoul to the world, now they know"
+    },
+    {
+      "video": "video/runit/My zone_ we_re never alone.webm",
+      "videoMp4": "video/runit/mp4/My zone_ we_re never alone.mp4",
+      "korean": "My zone, we're never alone",
+      "russian": "Это моя территория, мы никогда не одни",
+      "new": true,
+      "english": "My zone, we're never alone"
+    },
+    {
+      "video": "video/runit/이 순간이 proof we made it.webm",
+      "videoMp4": "video/runit/mp4/이 순간이 proof we made it.mp4",
+      "korean": "이 순간이 proof we made it",
+      "russian": "Этот момент — доказательство, что мы смогли",
+      "new": true,
+      "english": "This moment is proof we made it"
+    },
+    {
+      "video": "video/runit/Long nights waited never faded.webm",
+      "videoMp4": "video/runit/mp4/Long nights waited never faded.mp4",
+      "korean": "Long nights waited never faded",
+      "russian": "Долгие ночи ожидания — и мы не угасли",
+      "new": true,
+      "english": "Long nights waited never faded"
+    },
+    {
+      "video": "video/runit/All that pain_ yeah_ I paid it.webm",
+      "videoMp4": "video/runit/mp4/All that pain_ yeah_ I paid it.mp4",
+      "korean": "All that pain, yeah, I paid it",
+      "russian": "Вся эта боль — да, я заплатил свою цену",
+      "new": true,
+      "english": "All that pain, yeah, I paid it"
+    },
+    {
+      "video": "video/runit/흘렸던 피눈물 I saved it.webm",
+      "videoMp4": "video/runit/mp4/흘렸던 피눈물 I saved it.mp4",
+      "korean": "흘렸던 피눈물 I saved it",
+      "russian": "Кровавые слёзы, что я пролил, — я их сберёг",
+      "new": true,
+      "english": "The tears of blood I shed — I saved them"
+    },
+    {
+      "video": "video/runit/우리 발걸음 맞춰 더 빨라지고 강해지는 그들의 심장 박동 소리.webm",
+      "videoMp4": "video/runit/mp4/우리 발걸음 맞춰 더 빨라지고 강해지는 그들의 심장 박동 소리.mp4",
+      "korean": "우리 발걸음 맞춰 더 빨라지고 강해지는 그들의 심장 박동 소리",
+      "russian": "В такт нашим шагам их сердца бьются всё быстрее и сильнее",
+      "new": true,
+      "english": "In step with us, the sound of their heartbeat getting faster and stronger"
+    },
+    {
+      "video": "video/runit/That_s our motivation_ 멈출 수 없지_ until we_re chasing victory.webm",
+      "videoMp4": "video/runit/mp4/That_s our motivation_ 멈출 수 없지_ until we_re chasing victory.mp4",
+      "korean": "That's our motivation, 멈출 수 없지, until we're chasing victory",
+      "russian": "Это наша мотивация, нам не остановиться, пока гонимся за победой",
+      "new": true,
+      "english": "That's our motivation, we can't stop, until we're chasing victory"
+    },
+    {
+      "video": "video/runit/우리 이야긴 남겨질 history.webm",
+      "videoMp4": "video/runit/mp4/우리 이야긴 남겨질 history.mp4",
+      "korean": "우리 이야긴 남겨질 history",
+      "russian": "Наша история войдёт в историю",
+      "new": true,
+      "english": "Our story will be left behind as history"
+    },
+    {
+      "video": "video/runit/흥얼거리던 멜로딘 symphony.webm",
+      "videoMp4": "video/runit/mp4/흥얼거리던 멜로딘 symphony.mp4",
+      "korean": "흥얼거리던 멜로딘 symphony",
+      "russian": "Мелодия, что мы напевали, — теперь симфония",
+      "new": true,
+      "english": "The melody we used to hum is now a symphony"
+    },
+    {
+      "video": "video/runit/우릴 부르는 소리가 들려와 더 넓어진 세상에 뛰어들지.webm",
+      "videoMp4": "video/runit/mp4/우릴 부르는 소리가 들려와 더 넓어진 세상에 뛰어들지.mp4",
+      "korean": "우릴 부르는 소리가 들려와 더 넓어진 세상에 뛰어들지",
+      "russian": "Слышу, как нас зовут, — и мы ныряем в мир, что стал шире",
+      "new": true,
+      "english": "I hear the sound calling us, and we dive into a wider world"
+    }
+  ],
+  "b2": [],
+  "b3": [],
+  "b4": [],
+  "b5": []
+}

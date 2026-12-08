@@ -133,6 +133,13 @@
       "title_en": "HWASA - Good Goodbye",
       "cover": "videothemes/songs_covers/song7.png",
       "masterJsonPath": "videothemes/json/videotheme56.json",
+      "isNewSong": false
+    },
+    "song8": {
+      "title": "Stray Kids - RUN IT",
+      "title_en": "Stray Kids - RUN IT",
+      "cover": "videothemes/songs_covers/song8.png",
+      "masterJsonPath": "videothemes/json/videotheme62.json",
       "isNewSong": true
     }
   },
