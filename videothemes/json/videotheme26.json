@@ -227,6 +227,10 @@
       "video": "video/tafun/월급 한두 달 안 밀리는 회사 없다잖아요 예.webm",
       "videoMp4": "video/tafun/mp4/월급 한두 달 안 밀리는 회사 없다잖아요 예.mp4",
       "korean": "월급 한두 달 안 밀리는 회사 없다잖아요 예",
+      "numbers": [
+        1,
+        2
+      ],
       "russian": "Говорят же, нет компаний, где зарплату не задерживают хотя бы на месяц-два",
       "english": "They say there’s no company that doesn’t delay salaries for at least a month or two."
     },

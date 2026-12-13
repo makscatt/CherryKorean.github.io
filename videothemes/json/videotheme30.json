@@ -550,6 +550,9 @@
       "video": "video/apl/화분이 하나 배달됐고요.webm",
       "videoMp4": "video/apl/mp4/화분이 하나 배달됐고요.mp4",
       "korean": "화분이 하나 배달됐고요",
+      "numbers": [
+        1
+      ],
       "russian": "Доставили один цветочный горшок",
       "english": "One flower pot was delivered."
     }

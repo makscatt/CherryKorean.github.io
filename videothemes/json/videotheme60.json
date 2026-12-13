@@ -73,6 +73,10 @@
       "video": "video/bongsoon/괴로울 때가 한두 번이 아니었다.webm",
       "videoMp4": "video/bongsoon/mp4/괴로울 때가 한두 번이 아니었다.mp4",
       "korean": "괴로울 때가 한두 번이 아니었다",
+      "numbers": [
+        1,
+        2
+      ],
       "russian": "Тяжело бывало не раз и не два.",
       "new": true,
       "english": "There were more than a few hard times.",

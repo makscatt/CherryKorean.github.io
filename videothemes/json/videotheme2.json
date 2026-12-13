@@ -587,6 +587,9 @@
       "video": "video/squidgame 2/선물은 하나.webm",
       "videoMp4": "video/squidgame 2/mp4/선물은 하나.mp4",
       "korean": "선물은 하나",
+      "numbers": [
+        1
+      ],
       "russian": "Один подарок",
       "english": "One gift."
     },

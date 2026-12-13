@@ -253,6 +253,9 @@
       "video": "video/demon/나랑 계약을 하나 해야 돼.webm",
       "videoMp4": "video/demon/mp4/나랑 계약을 하나 해야 돼.mp4",
       "korean": "나랑 계약을 하나 해야 돼",
+      "numbers": [
+        1
+      ],
       "russian": "Ты должен заключить со мной контракт",
       "new": true,
       "english": "We need to make a deal."

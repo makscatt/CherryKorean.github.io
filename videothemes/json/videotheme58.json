@@ -220,6 +220,9 @@
       "video": "video/jackpot/그렇게 아쉬우면 팀장님도 하나 드려요.webm",
       "videoMp4": "video/jackpot/mp4/그렇게 아쉬우면 팀장님도 하나 드려요.mp4",
       "korean": "그렇게 아쉬우면 팀장님도 하나 드려요?",
+      "numbers": [
+        1
+      ],
       "russian": "Раз вам так жалко — может, и вам один отдать?",
       "new": true,
       "english": "If you're that upset, should I give you one too?",
@@ -599,6 +602,9 @@
       "video": "video/jackpot/셔츠를 하나 잃어버렸네요.webm",
       "videoMp4": "video/jackpot/mp4/셔츠를 하나 잃어버렸네요.mp4",
       "korean": "셔츠를 하나 잃어버렸네요",
+      "numbers": [
+        1
+      ],
       "russian": "Похоже, одна рубашка потерялась.",
       "new": true,
       "english": "I seem to have lost one of your shirts.",
