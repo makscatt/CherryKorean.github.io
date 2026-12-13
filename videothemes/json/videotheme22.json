@@ -74,6 +74,9 @@
       "video": "video/jin/십 년을 매년 같은 날 같은 자리.webm",
       "videoMp4": "video/jin/mp4/십 년을 매년 같은 날 같은 자리.mp4",
       "korean": "십 년을 매년 같은 날 같은 자리",
+      "numbers": [
+        10
+      ],
       "russian": "Десять лет, каждый год, в тот же день и на том же месте",
       "english": "Ten years, the same day, the same place every year."
     },
@@ -195,6 +198,9 @@
       "video": "video/jin/983년 전.webm",
       "videoMp4": "video/jin/mp4/983년 전.mp4",
       "korean": "구백팔십삼년 전",
+      "numbers": [
+        983
+      ],
       "russian": "983 года назад",
       "english": "Nine hundred eighty-three years ago."
     },

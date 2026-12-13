@@ -4,6 +4,9 @@
       "video": "video/boyfriend/10년이나 지났으니까.webm",
       "videoMp4": "video/boyfriend/mp4/10년이나 지났으니까.mp4",
       "korean": "10년이나 지났으니까",
+      "numbers": [
+        10
+      ],
       "russian": "Ведь прошло уже десять лет.",
       "new": true,
       "english": "Because ten years have already passed."
@@ -188,6 +191,9 @@
       "video": "video/boyfriend/두 잔 살 필요가 없어서요.webm",
       "videoMp4": "video/boyfriend/mp4/두 잔 살 필요가 없어서요.mp4",
       "korean": "두 잔 살 필요가 없어서요",
+      "numbers": [
+        2
+      ],
       "russian": "Потому что не нужно покупать два напитка.",
       "new": true,
       "english": "Because there’s no need to buy two drinks."
@@ -336,6 +342,9 @@
       "video": "video/boyfriend/아메리카노 한잔 나왔습니다.webm",
       "videoMp4": "video/boyfriend/mp4/아메리카노 한잔 나왔습니다.mp4",
       "korean": "아메리카노 한 잔 나왔습니다",
+      "numbers": [
+        1
+      ],
       "russian": "Ваш американо готов.",
       "new": true,
       "english": "Your Americano is ready."
@@ -352,6 +361,10 @@
       "video": "video/boyfriend/알고 계셨어요_ 저희 둘이 한 팀인 거.webm",
       "videoMp4": "video/boyfriend/mp4/알고 계셨어요_ 저희 둘이 한 팀인 거.mp4",
       "korean": "알고 계셨어요? 저희 둘이 한 팀인 거",
+      "numbers": [
+        2,
+        1
+      ],
       "russian": "Вы знали? Что мы с вами в одной команде.",
       "new": true,
       "english": "Did you know? That the two of us are on the same team."
@@ -360,6 +373,9 @@
       "video": "video/boyfriend/앞으로 저녁 7시에 무조건 보내주세요.webm",
       "videoMp4": "video/boyfriend/mp4/앞으로 저녁 7시에 무조건 보내주세요.mp4",
       "korean": "앞으로 저녁 7시에 무조건 보내주세요",
+      "numbers": [
+        7
+      ],
       "russian": "Пожалуйста, отправляйте мне это обязательно в 7 вечера.",
       "new": true,
       "english": "From now on, please send it at 7 p.m. no matter what."

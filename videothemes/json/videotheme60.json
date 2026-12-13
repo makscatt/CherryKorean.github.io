@@ -91,6 +91,9 @@
       "video": "video/bongsoon/일주일에 두 번밖에 출근을 안 해.webm",
       "videoMp4": "video/bongsoon/mp4/일주일에 두 번밖에 출근을 안 해.mp4",
       "korean": "일주일에 두 번밖에 출근을 안 해",
+      "numbers": [
+        2
+      ],
       "russian": "На работу ходит всего два раза в неделю.",
       "new": true,
       "english": "He only goes to work twice a week.",
@@ -168,6 +171,9 @@
       "video": "video/bongsoon/아_ 저 이거 3년 약정인데요.webm",
       "videoMp4": "video/bongsoon/mp4/아_ 저 이거 3년 약정인데요.mp4",
       "korean": "아, 저 이거 3년 약정인데요",
+      "numbers": [
+        3
+      ],
       "russian": "Ой, у меня на него контракт на три года.",
       "new": true,
       "english": "Um, this phone is on a three-year contract.",
@@ -463,6 +469,9 @@
       "video": "video/bongsoon/밤 10시 넘으면 무서워서 다닐 수가 없어요.webm",
       "videoMp4": "video/bongsoon/mp4/밤 10시 넘으면 무서워서 다닐 수가 없어요.mp4",
       "korean": "밤 10시 넘으면 무서워서 다닐 수가 없어요",
+      "numbers": [
+        10
+      ],
       "russian": "После десяти вечера там страшно ходить.",
       "new": true,
       "english": "After 10 p.m. it's too scary to walk around there.",
@@ -628,6 +637,11 @@
       "video": "video/bongsoon/자_ 내가 하나_ 둘_ 셋 하면 바로 붙는 거다_ 알았지.webm",
       "videoMp4": "video/bongsoon/mp4/자_ 내가 하나_ 둘_ 셋 하면 바로 붙는 거다_ 알았지.mp4",
       "korean": "자, 내가 하나, 둘, 셋 하면 바로 붙는 거다, 알았지?",
+      "numbers": [
+        1,
+        2,
+        3
+      ],
       "russian": "Так, на счёт «раз, два, три» сразу начинаете, ясно?",
       "new": true,
       "english": "Okay, when I say one, two, three, you go at it right away, got it?",
@@ -647,6 +661,9 @@
       "video": "video/bongsoon/내일 10시까지 비서실로 오고.webm",
       "videoMp4": "video/bongsoon/mp4/내일 10시까지 비서실로 오고.mp4",
       "korean": "내일 10시까지 비서실로 오고",
+      "numbers": [
+        10
+      ],
       "russian": "Завтра к десяти приходи в приёмную,",
       "new": true,
       "english": "Come to the secretary's office by 10 tomorrow,",
@@ -715,6 +732,9 @@
       "video": "video/bongsoon/내가 널 고용한 이유 중 하나.webm",
       "videoMp4": "video/bongsoon/mp4/내가 널 고용한 이유 중 하나.mp4",
       "korean": "내가 널 고용한 이유 중 하나",
+      "numbers": [
+        1
+      ],
       "russian": "Одна из причин, почему я тебя нанял.",
       "new": true,
       "english": "One of the reasons I hired you.",
@@ -766,6 +786,9 @@
       "video": "video/bongsoon/우리 둘만 내 스케줄 알아야 될 것 같아.webm",
       "videoMp4": "video/bongsoon/mp4/우리 둘만 내 스케줄 알아야 될 것 같아.mp4",
       "korean": "우리 둘만 내 스케줄 알아야 될 것 같아",
+      "numbers": [
+        2
+      ],
       "russian": "Похоже, моё расписание должны знать только мы двое.",
       "new": true,
       "english": "I think only the two of us should know my schedule.",
@@ -915,6 +938,9 @@
       "video": "video/bongsoon/12시요.webm",
       "videoMp4": "video/bongsoon/mp4/12시요.mp4",
       "korean": "12시요?",
+      "numbers": [
+        12
+      ],
       "russian": "На двенадцать?",
       "new": true,
       "english": "Twelve o'clock?",
@@ -1184,6 +1210,9 @@
       "video": "video/bongsoon/왜 하나는 죽이고.webm",
       "videoMp4": "video/bongsoon/mp4/왜 하나는 죽이고.mp4",
       "korean": "왜 하나는 죽이고",
+      "numbers": [
+        1
+      ],
       "russian": "Почему одну убили, а…",
       "new": true,
       "english": "Why kill one, and…",

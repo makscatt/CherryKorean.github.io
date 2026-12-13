@@ -130,6 +130,9 @@
       "video": "video/vincenco/저 2년 전에 끝났어요.webm",
       "videoMp4": "video/vincenco/mp4/저 2년 전에 끝났어요.mp4",
       "korean": "저 2년 전에 끝났어요",
+      "numbers": [
+        2
+      ],
       "russian": "Я бросила 2 года назад",
       "english": "I ended it two years ago."
     },
@@ -137,6 +140,9 @@
       "video": "video/vincenco/담배 하나 주고 가.webm",
       "videoMp4": "video/vincenco/mp4/담배 하나 주고 가.mp4",
       "korean": "담배 하나 주고 가",
+      "numbers": [
+        1
+      ],
       "russian": "Дай сигарету и иди",
       "english": "Give me a cigarette and go."
     },
@@ -258,6 +264,9 @@
       "video": "video/vincenco/한 달 안에 모든 걸 끝내야 해.webm",
       "videoMp4": "video/vincenco/mp4/한 달 안에 모든 걸 끝내야 해.mp4",
       "korean": "한 달 안에 모든 걸 끝내야 해",
+      "numbers": [
+        1
+      ],
       "russian": "Нужно успеть все за месяц",
       "english": "I have to finish everything in a month."
     },
@@ -289,6 +298,9 @@
       "video": "video/vincenco/5년 전에 왔을 때는.webm",
       "videoMp4": "video/vincenco/mp4/5년 전에 왔을 때는.mp4",
       "korean": "5년 전에 왔을 때는",
+      "numbers": [
+        5
+      ],
       "russian": "Когда он приезжал 5 лет назад",
       "new": true,
       "english": "When he came 5 years ago.",
@@ -391,6 +403,9 @@
       "video": "video/vincenco/여기 블라인드를 하나 해야겠어.webm",
       "videoMp4": "video/vincenco/mp4/여기 블라인드를 하나 해야겠어.mp4",
       "korean": "여기 블라인드를 하나 해야겠어",
+      "numbers": [
+        1
+      ],
       "russian": "Надо сюда жалюзи повесить",
       "new": true,
       "english": "I need to put up a blind here."
@@ -511,6 +526,9 @@
       "video": "video/vincenco/4000달러 넘겠는데.webm",
       "videoMp4": "video/vincenco/mp4/4000달러 넘겠는데.mp4",
       "korean": "4000달러 넘겠는데",
+      "numbers": [
+        4000
+      ],
       "russian": "Да тут больше 4 тыщ $ будет",
       "new": true,
       "english": "It's going to be over $4000."

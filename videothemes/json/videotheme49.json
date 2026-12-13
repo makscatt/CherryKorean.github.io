@@ -188,6 +188,9 @@
       "video": "video/stickylove/드나든 지 한 3년쯤 됐어요.webm",
       "videoMp4": "video/stickylove/mp4/드나든 지 한 3년쯤 됐어요.mp4",
       "korean": "드나든 지 한 3년쯤 됐어요",
+      "numbers": [
+        3
+      ],
       "russian": "Хожу сюда уже года три.",
       "new": true,
       "english": "I've been coming here for about three years.",
@@ -502,6 +505,9 @@
       "video": "video/stickylove/우리 2년이나 만났다고 했지.webm",
       "videoMp4": "video/stickylove/mp4/우리 2년이나 만났다고 했지.mp4",
       "korean": "우리 2년이나 만났다고 했지?",
+      "numbers": [
+        2
+      ],
       "russian": "Вы сказали, мы встречались целых два года?",
       "new": true,
       "english": "You said we dated for two whole years?",

@@ -79,6 +79,9 @@
       "video": "video/squid game/한 판 더 해.webm",
       "videoMp4": "video/squid game/mp4/한 판 더 해.mp4",
       "korean": "한 판 더 해",
+      "numbers": [
+        1
+      ],
       "russian": "Еще раунд",
       "english": "Let's play another round."
     },
@@ -93,6 +96,9 @@
       "video": "video/squid game/십만원을 드리겠습니다.webm",
       "videoMp4": "video/squid game/mp4/십만원을 드리겠습니다.mp4",
       "korean": "십만원을 드리겠습니다",
+      "numbers": [
+        100000
+      ],
       "russian": "Дам 100 тысяч вон",
       "english": "I'll give you 100,000 won."
     },
@@ -165,6 +171,9 @@
       "video": "video/squid game/만원만 빌려 주시면 안될까요.webm",
       "videoMp4": "video/squid game/mp4/만원만 빌려 주시면 안될까요.mp4",
       "korean": "만원만 빌려 주시면 안될까요",
+      "numbers": [
+        10000
+      ],
       "russian": "Одолжите мне 10 тысяч вон?",
       "english": "Could you lend me 10,000 won?"
     },
@@ -179,6 +188,9 @@
       "video": "video/squid game/알았어 7시.webm",
       "videoMp4": "video/squid game/mp4/알았어 7시.mp4",
       "korean": "알았어 7시",
+      "numbers": [
+        7
+      ],
       "russian": "Понял, в 7 часов",
       "english": "Got it, 7 o'clock."
     },
@@ -284,6 +296,9 @@
       "video": "video/squid game/우리가 당신들 말을 믿어야 할 이유를 하나만 대봐.webm",
       "videoMp4": "video/squid game/mp4/우리가 당신들 말을 믿어야 할 이유를 하나만 대봐.mp4",
       "korean": "우리가 당신들 말을 믿어야 할 이유를 하나만 대봐",
+      "numbers": [
+        1
+      ],
       "russian": "Назовите хотя бы одну причину верить вам",
       "english": "Give me one reason to trust you."
     },
@@ -291,6 +306,9 @@
       "video": "video/squid game/이백십팔번(218).webm",
       "videoMp4": "video/squid game/mp4/이백십팔번(218).mp4",
       "korean": "이백십팔번(218)",
+      "numbers": [
+        218
+      ],
       "russian": "Номер 218",
       "english": "Room 218"
     },
@@ -392,6 +410,9 @@
       "video": "video/squidgame 2/5 분만 있다 와 줄래.webm",
       "videoMp4": "video/squidgame 2/mp4/5 분만 있다 와 줄래.mp4",
       "korean": "오 분만 있다 와 줄래?",
+      "numbers": [
+        5
+      ],
       "russian": "Ты не мог бы зайти через 5 минут?",
       "english": "Can you come in five minutes?"
     },
@@ -469,6 +490,9 @@
       "video": "video/squidgame 2/아침 열시부터 밤 열시까지.webm",
       "videoMp4": "video/squidgame 2/mp4/아침 열시부터 밤 열시까지.mp4",
       "korean": "아침 열시부터 밤 열시까지",
+      "numbers": [
+        10
+      ],
       "russian": "С 10 утра до 10 вечера",
       "english": "From 10 AM to 10 PM."
     },
@@ -476,6 +500,9 @@
       "video": "video/squidgame 2/다시 일년을 기다려야 할 수도 있어요.webm",
       "videoMp4": "video/squidgame 2/mp4/다시 일년을 기다려야 할 수도 있어요.mp4",
       "korean": "다시 일년을 기다려야 할 수도 있어요",
+      "numbers": [
+        1
+      ],
       "russian": "Снова буду вынужден ждать целый год",
       "english": "I might have to wait another year."
     },
@@ -652,6 +679,9 @@
       "video": "video/squidgame 2/이거 하나만 인정해.webm",
       "videoMp4": "video/squidgame 2/mp4/이거 하나만 인정해.mp4",
       "korean": "이거 하나만 인정해",
+      "numbers": [
+        1
+      ],
       "russian": "Признайся только в одном",
       "new": true,
       "english": "Just admit this one thing."

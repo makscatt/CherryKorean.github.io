@@ -235,6 +235,9 @@
       "video": "video/siren/사장님 덕분에 단체 계약 하나 또 날렸네요.webm",
       "videoMp4": "video/siren/mp4/사장님 덕분에 단체 계약 하나 또 날렸네요.mp4",
       "korean": "사장님 덕분에 단체 계약 하나 또 날렸네요.",
+      "numbers": [
+        1
+      ],
       "russian": "Благодаря вам опять слетел один групповой договор.",
       "new": true,
       "english": "Thanks to you, another group contract fell through.",
@@ -442,6 +445,9 @@
       "video": "video/siren/한 10시 정도까지는 애프터 파티가 있었고요.webm",
       "videoMp4": "video/siren/mp4/한 10시 정도까지는 애프터 파티가 있었고요.mp4",
       "korean": "한 10시 정도까지는 애프터 파티가 있었고요.",
+      "numbers": [
+        10
+      ],
       "russian": "Примерно до десяти была афтепати.",
       "new": true,
       "english": "There was an after-party until about ten.",

@@ -109,6 +109,9 @@
       "video": "video/rusure/25년.webm",
       "videoMp4": "video/rusure/mp4/25년.mp4",
       "korean": "25년",
+      "numbers": [
+        25
+      ],
       "russian": "25 лет",
       "english": "25 years."
     },
@@ -244,6 +247,9 @@
       "video": "video/rusure/13년 차입니다.webm",
       "videoMp4": "video/rusure/mp4/13년 차입니다.mp4",
       "korean": "13년 차입니다",
+      "numbers": [
+        13
+      ],
       "russian": "У меня 13 лет стажа",
       "english": "I have 13 years of experience."
     },

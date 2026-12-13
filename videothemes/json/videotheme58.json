@@ -438,6 +438,9 @@
       "video": "video/jackpot/한잔해 한잔해.webm",
       "videoMp4": "video/jackpot/mp4/한잔해 한잔해.mp4",
       "korean": "한잔해 한잔해",
+      "numbers": [
+        1
+      ],
       "russian": "Давай, выпей. Выпей.",
       "new": true,
       "english": "Have a drink. Go on, drink.",
@@ -476,6 +479,9 @@
       "video": "video/jackpot/언니_ 여기 한 병 더요.webm",
       "videoMp4": "video/jackpot/mp4/언니_ 여기 한 병 더요.mp4",
       "korean": "언니, 여기 한 병 더요",
+      "numbers": [
+        1
+      ],
       "russian": "Девушка, нам ещё бутылку!",
       "new": true,
       "english": "Excuse me, one more bottle here!",
@@ -791,6 +797,9 @@
       "video": "video/jackpot/만 원 받았습니다.webm",
       "videoMp4": "video/jackpot/mp4/만 원 받았습니다.mp4",
       "korean": "만 원 받았습니다.",
+      "numbers": [
+        10000
+      ],
       "russian": "Десять тысяч вон, принято.",
       "new": true,
       "english": "Ten thousand won, received.",
@@ -821,6 +830,9 @@
       "video": "video/jackpot/로또 하나 하시겠어요.webm",
       "videoMp4": "video/jackpot/mp4/로또 하나 하시겠어요.mp4",
       "korean": "로또 하나 하시겠어요?",
+      "numbers": [
+        1
+      ],
       "russian": "Может, возьмёте лотерейный билет?",
       "new": true,
       "english": "Would you like a lottery ticket?",
@@ -831,6 +843,10 @@
       "video": "video/jackpot/맥주 5천 원_ 로또 5천 원 하면 딱 만 원인데.webm",
       "videoMp4": "video/jackpot/mp4/맥주 5천 원_ 로또 5천 원 하면 딱 만 원인데.mp4",
       "korean": "맥주 5천 원, 로또 5천 원 하면 딱 만 원인데.",
+      "numbers": [
+        5000,
+        10000
+      ],
       "russian": "Пиво — пять тысяч, лотерея — пять тысяч, как раз десять тысяч выходит.",
       "new": true,
       "english": "Beer's 5,000 won, a lottery ticket's 5,000 — that makes exactly 10,000.",
@@ -841,6 +857,9 @@
       "video": "video/jackpot/네_ 하나 주세요_ 그러면.webm",
       "videoMp4": "video/jackpot/mp4/네_ 하나 주세요_ 그러면.mp4",
       "korean": "네, 하나 주세요, 그러면.",
+      "numbers": [
+        1
+      ],
       "russian": "Да, тогда дайте один.",
       "new": true,
       "english": "Okay, give me one, then.",
@@ -871,6 +890,9 @@
       "video": "video/jackpot/봉투값 100원 안 주셨는데요.webm",
       "videoMp4": "video/jackpot/mp4/봉투값 100원 안 주셨는데요.mp4",
       "korean": "봉투값 100원 안 주셨는데요.",
+      "numbers": [
+        100
+      ],
       "russian": "Вы же за пакет 100 вон не заплатили.",
       "new": true,
       "english": "You didn't pay the 100 won for the bag.",

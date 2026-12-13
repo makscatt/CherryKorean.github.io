@@ -100,6 +100,9 @@
       "video": "video/shopforkillers/20분입니다.webm",
       "videoMp4": "video/shopforkillers/mp4/20분입니다.mp4",
       "korean": "20분입니다",
+      "numbers": [
+        20
+      ],
       "russian": "Двадцать минут.",
       "new": true,
       "english": "Twenty minutes.",
@@ -202,6 +205,9 @@
       "video": "video/shopforkillers/뭐 하나만 확인 좀 할게.webm",
       "videoMp4": "video/shopforkillers/mp4/뭐 하나만 확인 좀 할게.mp4",
       "korean": "뭐 하나만 확인 좀 할게",
+      "numbers": [
+        1
+      ],
       "russian": "Дай-ка одно проверю.",
       "new": true,
       "english": "Let me just check one thing.",
@@ -211,6 +217,9 @@
       "video": "video/shopforkillers/12시에 야외 사격장 일정 있습니다.webm",
       "videoMp4": "video/shopforkillers/mp4/12시에 야외 사격장 일정 있습니다.mp4",
       "korean": "12시에 야외 사격장 일정 있습니다",
+      "numbers": [
+        12
+      ],
       "russian": "В 12 у него стрельбы на открытом полигоне.",
       "new": true,
       "english": "At 12 he has a session at the outdoor range.",
@@ -429,6 +438,9 @@
       "video": "video/shopforkillers/보기로 한 시간이 3시 아니었습니까.webm",
       "videoMp4": "video/shopforkillers/mp4/보기로 한 시간이 3시 아니었습니까.mp4",
       "korean": "보기로 한 시간이 3시 아니었습니까",
+      "numbers": [
+        3
+      ],
       "russian": "Разве мы договаривались не на три?",
       "new": true,
       "english": "Weren't we supposed to meet at three?",
@@ -447,6 +459,9 @@
       "video": "video/shopforkillers/2시 반부터 와서 앉아 있었는데.webm",
       "videoMp4": "video/shopforkillers/mp4/2시 반부터 와서 앉아 있었는데.mp4",
       "korean": "2시 반부터 와서 앉아 있었는데",
+      "numbers": [
+        2
+      ],
       "russian": "Я тут с половины третьего сижу.",
       "new": true,
       "english": "I've been sitting here since two-thirty.",
@@ -492,6 +507,9 @@
       "video": "video/shopforkillers/다섯 시간 after 5 hours 우리 나가요.webm",
       "videoMp4": "video/shopforkillers/mp4/다섯 시간 after 5 hours 우리 나가요.mp4",
       "korean": "다섯 시간 after 5 hours 우리 나가요",
+      "numbers": [
+        5
+      ],
       "russian": "Через пять часов мы выходим.",
       "new": true,
       "english": "In five hours we go out.",
@@ -690,6 +708,9 @@
       "video": "video/shopforkillers/그_ 한 시간마다 셔틀버스가 시내까지 운행해서요.webm",
       "videoMp4": "video/shopforkillers/mp4/그_ 한 시간마다 셔틀버스가 시내까지 운행해서요.mp4",
       "korean": "그, 한 시간마다 셔틀버스가 시내까지 운행해서요",
+      "numbers": [
+        1
+      ],
       "russian": "Ну, каждый час до города ходит шаттл.",
       "new": true,
       "english": "Well, there’s a shuttle bus into town every hour.",
@@ -1174,6 +1195,9 @@
       "video": "video/shopforkillers/그_ 30분 후에 원장님 회진 있어요.webm",
       "videoMp4": "video/shopforkillers/mp4/그_ 30분 후에 원장님 회진 있어요.mp4",
       "korean": "그, 30분 후에 원장님 회진 있어요",
+      "numbers": [
+        30
+      ],
       "russian": "Через полчаса обход главврача.",
       "new": true,
       "english": "The director will be doing rounds in thirty minutes.",

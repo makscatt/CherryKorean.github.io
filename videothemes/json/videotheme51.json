@@ -6,6 +6,10 @@
       "video": "video/agentkim/10분 뒤에 5대5 시합한다.webm",
       "videoMp4": "video/agentkim/mp4/10분 뒤에 5대5 시합한다.mp4",
       "korean": "10분 뒤에 5대5 시합한다",
+      "numbers": [
+        10,
+        5
+      ],
       "russian": "Через десять минут играем пять на пять.",
       "new": true,
       "english": "We're playing five-on-five in ten minutes.",
@@ -15,6 +19,9 @@
       "video": "video/agentkim/50만 원짜리 티셔츠 사줬잖아.webm",
       "videoMp4": "video/agentkim/mp4/50만 원짜리 티셔츠 사줬잖아.mp4",
       "korean": "50만 원짜리 티셔츠 사줬잖아",
+      "numbers": [
+        500000
+      ],
       "russian": "Я же тебе футболку за пятьсот тысяч купил.",
       "new": true,
       "english": "I bought you that five-hundred-thousand-won T-shirt.",
@@ -254,6 +261,9 @@
       "video": "video/agentkim/다시 한번 이런 일이 생기면 그땐.webm",
       "videoMp4": "video/agentkim/mp4/다시 한번 이런 일이 생기면 그땐.mp4",
       "korean": "다시 한번 이런 일이 생기면 그땐",
+      "numbers": [
+        1
+      ],
       "russian": "Если это повторится ещё раз, то тогда…",
       "new": true,
       "english": "If this happens one more time, then…",
@@ -541,6 +551,9 @@
       "video": "video/agentkim/여섯 시에 칼같이 출발해야 합니다.webm",
       "videoMp4": "video/agentkim/mp4/여섯 시에 칼같이 출발해야 합니다.mp4",
       "korean": "여섯 시에 칼같이 출발해야 합니다",
+      "numbers": [
+        6
+      ],
       "russian": "В шесть выезжаем минута в минуту.",
       "new": true,
       "english": "We have to leave at six sharp.",
@@ -550,6 +563,9 @@
       "video": "video/agentkim/우리 1년에 한 번 뭉치는 날이잖아 오늘.webm",
       "videoMp4": "video/agentkim/mp4/우리 1년에 한 번 뭉치는 날이잖아 오늘.mp4",
       "korean": "우리 1년에 한 번 뭉치는 날이잖아 오늘",
+      "numbers": [
+        1
+      ],
       "russian": "Сегодня же тот самый день, когда мы раз в год собираемся.",
       "new": true,
       "english": "Today's the one day a year we all get together.",

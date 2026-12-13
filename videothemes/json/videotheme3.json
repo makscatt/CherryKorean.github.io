@@ -111,6 +111,9 @@
       "video": "video/healer/쾌속정을 타고 두 간 반 거리.webm",
       "videoMp4": "video/healer/mp4/쾌속정을 타고 두 간 반 거리.mp4",
       "korean": "쾌속정을 타고 두 시간 반 거리",
+      "numbers": [
+        2
+      ],
       "russian": "2 с половиной часа на Лодке",
       "english": "Two and a half hours by speedboat."
     },
@@ -160,6 +163,9 @@
       "video": "video/healer/지금 함정에 네 발로 기어 들어온 거야.webm",
       "videoMp4": "video/healer/mp4/지금 함정에 네 발로 기어 들어온 거야.mp4",
       "korean": "지금 함정에 네 발로 기어 들어온 거야?",
+      "numbers": [
+        4
+      ],
       "russian": "Ты, что, заманила меня в ловушку?",
       "english": "Did you just crawl into a trap?"
     },
@@ -181,6 +187,9 @@
       "video": "video/healer/오백이면.webm",
       "videoMp4": "video/healer/mp4/오백이면.mp4",
       "korean": "오백이면",
+      "numbers": [
+        500
+      ],
       "russian": "Если 500",
       "english": "If it's 500.",
       "group": 1
@@ -189,6 +198,9 @@
       "video": "video/healer/나 이백오심 아줌마 이백오십.webm",
       "videoMp4": "video/healer/mp4/나 이백오심 아줌마 이백오십.mp4",
       "korean": "나 이백오십 아줌마 이백오십",
+      "numbers": [
+        250
+      ],
       "russian": "Мне 250, тётушке 250",
       "english": "I get 250, and the lady gets 250.",
       "group": 1
@@ -233,6 +245,9 @@
       "video": "video/healer/칠백삼호 이거 우리 집인데.webm",
       "videoMp4": "video/healer/mp4/칠백삼호 이거 우리 집인데.mp4",
       "korean": "칠백삼호 이거 우리 집인데",
+      "numbers": [
+        703
+      ],
       "russian": "703-я, это наша квартира",
       "new": true,
       "english": "703, this is our place."

@@ -166,6 +166,9 @@
       "video": "video/30days/그래서 두 분 결혼을 순조롭게 하셨습니까.webm",
       "videoMp4": "video/30days/mp4/그래서 두 분 결혼을 순조롭게 하셨습니까.mp4",
       "korean": "그래서 두 분 결혼을 순조롭게 하셨습니까?",
+      "numbers": [
+        2
+      ],
       "russian": "И что, свадьба у вас прошла гладко?",
       "new": true,
       "english": "So did the two of you get married without a hitch?",
@@ -220,6 +223,9 @@
       "video": "video/30days/근데 둘이 같이 있다가 또 확 붙어 보면 그때는 왜 할 겁니까.webm",
       "videoMp4": "video/30days/mp4/근데 둘이 같이 있다가 또 확 붙어 보면 그때는 왜 할 겁니까.mp4",
       "korean": "근데 둘이 같이 있다가 또 확 붙어 보면 그때는 왜 할 겁니까?",
+      "numbers": [
+        2
+      ],
       "russian": "А если они побудут вместе и снова сойдутся — тогда что делать будете?",
       "new": true,
       "english": "And if the two of them end up falling for each other again — what will you do then?",
@@ -307,6 +313,9 @@
       "video": "video/30days/3개월 뒤에 내가 판단할 테니까.webm",
       "videoMp4": "video/30days/mp4/3개월 뒤에 내가 판단할 테니까.mp4",
       "korean": "3개월 뒤에 내가 판단할 테니까",
+      "numbers": [
+        3
+      ],
       "russian": "Через три месяца я приму решение.",
       "new": true,
       "english": "I'll decide in three months.",
@@ -344,6 +353,9 @@
       "video": "video/30days/내가 딱 한 번만 얘기할 테니까.webm",
       "videoMp4": "video/30days/mp4/내가 딱 한 번만 얘기할 테니까.mp4",
       "korean": "내가 딱 한 번만 얘기할 테니까",
+      "numbers": [
+        1
+      ],
       "russian": "Скажу только один раз.",
       "new": true,
       "english": "I'm only going to say this once.",
@@ -502,6 +514,9 @@
       "video": "video/30days/다시 한 번만 생각해 주십시오.webm",
       "videoMp4": "video/30days/mp4/다시 한 번만 생각해 주십시오.mp4",
       "korean": "다시 한 번만 생각해 주십시오.",
+      "numbers": [
+        1
+      ],
       "russian": "Прошу, подумайте ещё раз.",
       "new": true,
       "english": "Please think it over one more time.",
@@ -542,6 +557,9 @@
       "video": "video/30days/둘이 같이 있는 건 아니겠지.webm",
       "videoMp4": "video/30days/mp4/둘이 같이 있는 건 아니겠지.mp4",
       "korean": "둘이 같이 있는 건 아니겠지?",
+      "numbers": [
+        2
+      ],
       "russian": "Они же не вместе, надеюсь?",
       "new": true,
       "english": "They're not together, are they?",
@@ -686,6 +704,9 @@
       "video": "video/30days/아니 반찬 하나 사먹는데.webm",
       "videoMp4": "video/30days/mp4/아니 반찬 하나 사먹는데.mp4",
       "korean": "아니 반찬 하나 사먹는데",
+      "numbers": [
+        1
+      ],
       "russian": "Да что такого, купили одну закуску.",
       "new": true,
       "english": "Come on, it's just one side dish we bought.",
@@ -939,6 +960,9 @@
       "video": "video/30days/우리 고3 때 담임 선생님이셔.webm",
       "videoMp4": "video/30days/mp4/우리 고3 때 담임 선생님이셔.mp4",
       "korean": "우리 고3 때 담임 선생님이셔.",
+      "numbers": [
+        3
+      ],
       "russian": "Это наш классный руководитель в выпускном классе.",
       "new": true,
       "english": "This is our homeroom teacher from senior year.",
@@ -1135,6 +1159,9 @@
       "video": "video/30days/야 30일 못 기다려.webm",
       "videoMp4": "video/30days/mp4/야 30일 못 기다려.mp4",
       "korean": "야 30일 못 기다려?",
+      "numbers": [
+        30
+      ],
       "russian": "Эй, тридцать дней подождать не можешь?",
       "new": true,
       "english": "Hey, can't you wait thirty days?",

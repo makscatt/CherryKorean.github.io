@@ -407,6 +407,9 @@
       "video": "video/kahoshijaak/부러진 것처럼 한 발로 뛰어도.webm",
       "videoMp4": "video/kahoshijaak/mp4/부러진 것처럼 한 발로 뛰어도.mp4",
       "korean": "부러진 것처럼 한 발로 뛰어도",
+      "numbers": [
+        1
+      ],
       "russian": "Пусть даже скача на одной ноге, словно сломанной",
       "new": true,
       "english": "Even if I hop on one leg as if it were broken"
@@ -439,6 +442,9 @@
       "video": "video/kahoshijaak/또 하나를 앞지르면.webm",
       "videoMp4": "video/kahoshijaak/mp4/또 하나를 앞지르면.mp4",
       "korean": "또 하나를 앞지르면",
+      "numbers": [
+        1
+      ],
       "russian": "Обогнав ещё одного",
       "new": true,
       "english": "When I overtake one more"

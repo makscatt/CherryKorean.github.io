@@ -119,6 +119,9 @@
       "video": "video/kalmar3/사백오십육 번 투표해 주세요.webm",
       "videoMp4": "video/kalmar3/mp4/사백오십육 번 투표해 주세요.mp4",
       "korean": "사백오십육 번 투표해 주세요",
+      "numbers": [
+        456
+      ],
       "russian": "Номер 456, проголосуйте",
       "english": "Vote for number 456, please."
     },
@@ -133,6 +136,9 @@
       "video": "video/kalmar3/사백사십팔번 투표해 주세요.webm",
       "videoMp4": "video/kalmar3/mp4/사백사십팔번 투표해 주세요.mp4",
       "korean": "사백사십팔번 투표해 주세요",
+      "numbers": [
+        448
+      ],
       "russian": "Номер 448, проголосуйте",
       "english": "Vote for number 448, please."
     },
@@ -140,6 +146,9 @@
       "video": "video/kalmar3/사백오십육 번.webm",
       "videoMp4": "video/kalmar3/mp4/사백오십육 번.mp4",
       "korean": "사백오십육 번",
+      "numbers": [
+        456
+      ],
       "russian": "Номер 456",
       "english": "Number 456."
     },
@@ -192,6 +201,9 @@
       "video": "video/kalmar3/네 번째 게임의 결과를 알려 드리겠습니다.webm",
       "videoMp4": "video/kalmar3/mp4/네 번째 게임의 결과를 알려 드리겠습니다.mp4",
       "korean": "네 번째 게임의 결과를 알려 드리겠습니다",
+      "numbers": [
+        4
+      ],
       "russian": "Я сообщу результаты четвёртой игры",
       "new": true,
       "english": "I'll let you know the results of the fourth game."
@@ -216,6 +228,9 @@
       "video": "video/kalmar3/39 번 투표해 주세요.webm",
       "videoMp4": "video/kalmar3/mp4/39 번 투표해 주세요.mp4",
       "korean": "39 번 투표해 주세요",
+      "numbers": [
+        39
+      ],
       "russian": "Номер 39, проголосуйте",
       "new": true,
       "english": "Please vote for number 39."

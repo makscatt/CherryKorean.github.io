@@ -223,6 +223,9 @@
       "video": "video/lookism/이렇게 좁은 방에 둘이서.webm",
       "videoMp4": "video/lookism/mp4/이렇게 좁은 방에 둘이서.mp4",
       "korean": "이렇게 좁은 방에 둘이서",
+      "numbers": [
+        2
+      ],
       "russian": "В такой тесной комнате вдвоём",
       "english": "Just the two of us in this tiny room."
     },
@@ -251,6 +254,9 @@
       "video": "video/lookism/커피 한 잔이 저렇게 비싸.webm",
       "videoMp4": "video/lookism/mp4/커피 한 잔이 저렇게 비싸.mp4",
       "korean": "커피 한 잔이 저렇게 비싸?!",
+      "numbers": [
+        1
+      ],
       "russian": "Настолько дорогой кофе?!",
       "english": "Is a cup of coffee really that expensive?!"
     },

@@ -975,6 +975,9 @@
       "video": "video/hwarang/두 사람.webm",
       "videoMp4": "video/hwarang/mp4/두 사람.mp4",
       "korean": "두 사람",
+      "numbers": [
+        2
+      ],
       "russian": "Два человека",
       "new": true,
       "english": "Two people."

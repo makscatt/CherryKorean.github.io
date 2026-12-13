@@ -207,6 +207,9 @@
       "video": "video/marry/커피 한 잔 사라.webm",
       "videoMp4": "video/marry/mp4/커피 한 잔 사라.mp4",
       "korean": "커피 한 잔 사라",
+      "numbers": [
+        1
+      ],
       "russian": "Кофе стакашку купи мне",
       "english": "Buy me a cup of coffee."
     },

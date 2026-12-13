@@ -228,6 +228,9 @@
       "video": "video/kumiho/이천이십년에.webm",
       "videoMp4": "video/kumiho/mp4/이천이십년에.mp4",
       "korean": "이천이십년에",
+      "numbers": [
+        2020
+      ],
       "russian": "В 2020 году",
       "english": "In 2020,"
     },
@@ -235,6 +238,9 @@
       "video": "video/kumiho/나는 한 번 죽었었다.webm",
       "videoMp4": "video/kumiho/mp4/나는 한 번 죽었었다.mp4",
       "korean": "나는 한 번 죽었었다",
+      "numbers": [
+        1
+      ],
       "russian": "Я уже умер однажды",
       "english": "I died once."
     },
@@ -258,6 +264,9 @@
       "video": "video/kumiho/여자 하나 때문에 산신의 지위를 버리고.webm",
       "videoMp4": "video/kumiho/mp4/여자 하나 때문에 산신의 지위를 버리고.mp4",
       "korean": "여자 하나 때문에 산신의 지위를 버리고",
+      "numbers": [
+        1
+      ],
       "russian": "Из-за одной женщины ты отказался от статуса бога гор",
       "english": "You gave up your status as a mountain god for one woman."
     },

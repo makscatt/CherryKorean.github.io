@@ -91,6 +91,9 @@
       "video": "video/skzcode/기차로 가면 몇 시간이지_ 두 시간.webm",
       "videoMp4": "video/skzcode/mp4/기차로 가면 몇 시간이지_ 두 시간.mp4",
       "korean": "기차로 가면 몇 시간이지? 두 시간?",
+      "numbers": [
+        2
+      ],
       "russian": "На поезде сколько ехать? Часа два?",
       "new": true,
       "english": "How long is it by train? Two hours?",
@@ -184,6 +187,9 @@
       "video": "video/skzcode/차 타고는 2시간인데.webm",
       "videoMp4": "video/skzcode/mp4/차 타고는 2시간인데.mp4",
       "korean": "차 타고는 2시간인데",
+      "numbers": [
+        2
+      ],
       "russian": "На машине — два часа, но",
       "new": true,
       "english": "By car it's two hours, but",
@@ -193,6 +199,9 @@
       "video": "video/skzcode/용돈 하나씩 뽑아야지.webm",
       "videoMp4": "video/skzcode/mp4/용돈 하나씩 뽑아야지.mp4",
       "korean": "용돈 하나씩 뽑아야지.",
+      "numbers": [
+        1
+      ],
       "russian": "Каждому надо вытянуть себе карманные деньги.",
       "new": true,
       "english": "Everyone has to draw their pocket money.",
@@ -269,6 +278,9 @@
       "video": "video/skzcode/근데 50만원이 안 되네.webm",
       "videoMp4": "video/skzcode/mp4/근데 50만원이 안 되네.mp4",
       "korean": "근데 50만 원이 안 되네?",
+      "numbers": [
+        500000
+      ],
       "russian": "Но до 500 тысяч вон не дотягивает?",
       "new": true,
       "english": "But it doesn't even reach 500,000 won?",
@@ -323,6 +335,9 @@
       "video": "video/skzcode/이쯤 빌런 하나 있어야지.webm",
       "videoMp4": "video/skzcode/mp4/이쯤 빌런 하나 있어야지.mp4",
       "korean": "이쯤 빌런 하나 있어야지.",
+      "numbers": [
+        1
+      ],
       "russian": "Тут как раз нужен один злодей.",
       "new": true,
       "english": "We need a villain about now.",
@@ -437,6 +452,9 @@
       "video": "video/skzcode/한 40분 안으로 가겠습니다.webm",
       "videoMp4": "video/skzcode/mp4/한 40분 안으로 가겠습니다.mp4",
       "korean": "한 40분 안으로 가겠습니다.",
+      "numbers": [
+        40
+      ],
       "russian": "Будем минут через сорок.",
       "new": true,
       "english": "We'll be there in about 40 minutes.",
@@ -446,6 +464,9 @@
       "video": "video/skzcode/양양은 생각보다 날씨가 괜찮아. 21도.webm",
       "videoMp4": "video/skzcode/mp4/양양은 생각보다 날씨가 괜찮아. 21도.mp4",
       "korean": "양양은 생각보다 날씨가 괜찮아. 21도.",
+      "numbers": [
+        21
+      ],
       "russian": "В Янъяне погода лучше, чем думалось. 21 градус.",
       "new": true,
       "english": "The weather in Yangyang is better than expected. 21 degrees.",
@@ -455,6 +476,9 @@
       "video": "video/skzcode/나 369 하고 싶은데 369 해도 되냐.webm",
       "videoMp4": "video/skzcode/mp4/나 369 하고 싶은데 369 해도 되냐.mp4",
       "korean": "나 369 하고 싶은데, 369 해도 되냐?",
+      "numbers": [
+        369
+      ],
       "russian": "Хочу сыграть в «369», можно в «369»?",
       "new": true,
       "english": "I want to play 369, can we play 369?",
@@ -502,6 +526,9 @@
       "video": "video/skzcode/야 근데 이렇게 하면 26만 원이야.webm",
       "videoMp4": "video/skzcode/mp4/야 근데 이렇게 하면 26만 원이야.mp4",
       "korean": "야, 근데 이렇게 하면 26만 원이야.",
+      "numbers": [
+        260000
+      ],
       "russian": "Слушай, а так выходит 260 тысяч вон.",
       "new": true,
       "english": "Hey, but this way it comes to 260,000 won.",
@@ -566,6 +593,9 @@
       "video": "video/skzcode/용과 한 번만 해주면 안 돼.webm",
       "videoMp4": "video/skzcode/mp4/용과 한 번만 해주면 안 돼.mp4",
       "korean": "용과 한 번만 해주면 안 돼?",
+      "numbers": [
+        1
+      ],
       "russian": "Может, разок сделаешь питайю?",
       "new": true,
       "english": "Can't you do the dragon fruit just once?",
@@ -670,6 +700,9 @@
       "video": "video/skzcode/내가 잡아야 돼 이 세 명.webm",
       "videoMp4": "video/skzcode/mp4/내가 잡아야 돼 이 세 명.mp4",
       "korean": "내가 잡아야 돼 이 세 명",
+      "numbers": [
+        3
+      ],
       "russian": "Мне надо поймать этих троих",
       "new": true,
       "english": "I have to catch these three",
@@ -688,6 +721,9 @@
       "video": "video/skzcode/자_ 저희의 두 번째 게임을 시작하겠습니다.webm",
       "videoMp4": "video/skzcode/mp4/자_ 저희의 두 번째 게임을 시작하겠습니다.mp4",
       "korean": "자, 저희의 두 번째 게임을 시작하겠습니다.",
+      "numbers": [
+        2
+      ],
       "russian": "Итак, начинаем нашу вторую игру.",
       "new": true,
       "english": "Alright, let's begin our second game.",
@@ -949,6 +985,11 @@
       "video": "video/skzcode/8_ 9_ 10개.webm",
       "videoMp4": "video/skzcode/mp4/8_ 9_ 10개.mp4",
       "korean": "8, 9, 10개!",
+      "numbers": [
+        8,
+        9,
+        10
+      ],
       "russian": "Восемь, девять, десять штук!",
       "new": true,
       "english": "Eight, nine, ten!",
@@ -1004,6 +1045,11 @@
       "video": "video/skzcode/하나_ 둘_ 셋.webm",
       "videoMp4": "video/skzcode/mp4/하나_ 둘_ 셋.mp4",
       "korean": "하나, 둘, 셋!",
+      "numbers": [
+        1,
+        2,
+        3
+      ],
       "russian": "Раз, два, три!",
       "new": true,
       "english": "One, two, three!",
@@ -1060,6 +1106,9 @@
       "video": "video/skzcode/아 일단 나도 라면 하나 먹어야겠다.webm",
       "videoMp4": "video/skzcode/mp4/아 일단 나도 라면 하나 먹어야겠다.mp4",
       "korean": "아 일단 나도 라면 하나 먹어야겠다",
+      "numbers": [
+        1
+      ],
       "russian": "Так, мне тоже надо съесть рамён",
       "new": true,
       "english": "Okay, I should have a ramyeon too",
@@ -1069,6 +1118,9 @@
       "video": "video/skzcode/물 담고 내려오는 거 누가 1등 했어요.webm",
       "videoMp4": "video/skzcode/mp4/물 담고 내려오는 거 누가 1등 했어요.mp4",
       "korean": "물 담고 내려오는 거 누가 1등 했어요?",
+      "numbers": [
+        1
+      ],
       "russian": "Кто первым спустился с водой?",
       "new": true,
       "english": "Who came first carrying the water down?",

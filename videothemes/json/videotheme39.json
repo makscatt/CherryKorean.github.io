@@ -4,6 +4,9 @@
       "video": "video/world/10분 쉬었다 가실게요.webm",
       "videoMp4": "video/world/mp4/10분 쉬었다 가실게요.mp4",
       "korean": "10분 쉬었다 가실게요",
+      "numbers": [
+        10
+      ],
       "russian": "Сделаем десятиминутный перерыв.",
       "new": true,
       "english": "We'll take a 10-minute break."
@@ -222,6 +225,9 @@
       "video": "video/world/두 번째 기회로 삼는 거다.webm",
       "videoMp4": "video/world/mp4/두 번째 기회로 삼는 거다.mp4",
       "korean": "두 번째 기회로 삼는 거다",
+      "numbers": [
+        2
+      ],
       "russian": "Считай это вторым шансом.",
       "new": true,
       "english": "Take it as a second chance."
@@ -286,6 +292,9 @@
       "video": "video/world/벌써 10억 깎였어요.webm",
       "videoMp4": "video/world/mp4/벌써 10억 깎였어요.mp4",
       "korean": "벌써 10억 깎였어요",
+      "numbers": [
+        1000000000
+      ],
       "russian": "Уже скинули 1 миллиард вон.",
       "new": true,
       "english": "It's already been reduced by 1 billion."
@@ -310,6 +319,9 @@
       "video": "video/world/본인들의 10년 후의 모습을 상상해 본다면.webm",
       "videoMp4": "video/world/mp4/본인들의 10년 후의 모습을 상상해 본다면.mp4",
       "korean": "본인들의 10년 후의 모습을 상상해 본다면",
+      "numbers": [
+        10
+      ],
       "russian": "Если представить, какими вы будете через десять лет...",
       "new": true,
       "english": "If you imagine what you yourselves will look like in ten years..."
@@ -600,6 +612,10 @@
       "video": "video/world/지금도 10초마다 10억씩 떨어집니다.webm",
       "videoMp4": "video/world/mp4/지금도 10초마다 10억씩 떨어집니다.mp4",
       "korean": "지금도 10초마다 10억씩 떨어집니다",
+      "numbers": [
+        10,
+        1000000000
+      ],
       "russian": "И сейчас каждые 10 секунд падает по 100 миллионов.",
       "new": true,
       "english": "Even now, it's dropping by 100 million every 10 seconds."

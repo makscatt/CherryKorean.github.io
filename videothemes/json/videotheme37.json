@@ -52,6 +52,9 @@
       "video": "video/wfools/꼭 20년 전 그때처럼.webm",
       "videoMp4": "video/wfools/mp4/꼭 20년 전 그때처럼.mp4",
       "korean": "꼭 20년 전 그때처럼",
+      "numbers": [
+        20
+      ],
       "russian": "Точно так же, как 20 лет назад.",
       "new": true,
       "english": "Just like back then, 20 years ago."
@@ -220,6 +223,9 @@
       "video": "video/wfools/실수는 평생 한 번뿐이잖아.webm",
       "videoMp4": "video/wfools/mp4/실수는 평생 한 번뿐이잖아.mp4",
       "korean": "실수는 평생 한 번뿐이잖아",
+      "numbers": [
+        1
+      ],
       "russian": "Ошибиться можно только раз в жизни, разве нет?",
       "new": true,
       "english": "You only get one mistake in your whole life, don’t you?"
@@ -398,6 +404,9 @@
       "video": "video/wfools/이십 년 전에 무슨 일이 있었는지.webm",
       "videoMp4": "video/wfools/mp4/이십 년 전에 무슨 일이 있었는지.mp4",
       "korean": "이십 년 전에 무슨 일이 있었는지",
+      "numbers": [
+        20
+      ],
       "russian": "Что произошло двадцать лет назад.",
       "new": true,
       "english": "What happened twenty years ago."

@@ -70,6 +70,9 @@
       "video": "video/crown/그 둘이 붙으면 누가 이길까요.webm",
       "videoMp4": "video/crown/mp4/그 둘이 붙으면 누가 이길까요.mp4",
       "korean": "그 둘이 붙으면 누가 이길까요?",
+      "numbers": [
+        2
+      ],
       "russian": "Если они сойдутся, кто, по‑вашему, победит?",
       "new": true,
       "english": "If they face off, who do you think will win?"
@@ -530,6 +533,9 @@
       "video": "video/crown/은밀한 부탁 하나를 좀.webm",
       "videoMp4": "video/crown/mp4/은밀한 부탁 하나를 좀.mp4",
       "korean": "은밀한 부탁 하나를 좀.",
+      "numbers": [
+        1
+      ],
       "russian": "Есть одна деликатная просьба.",
       "new": true,
       "english": "I have a delicate request."

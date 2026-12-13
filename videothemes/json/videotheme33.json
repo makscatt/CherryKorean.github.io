@@ -118,6 +118,9 @@
       "video": "video/tomorrow/두 분이 아는 사이 확실한 겁니까.webm",
       "videoMp4": "video/tomorrow/mp4/두 분이 아는 사이 확실한 겁니까.mp4",
       "korean": "두 분이 아는 사이 확실한 겁니까?",
+      "numbers": [
+        2
+      ],
       "russian": "Вы двое точно знакомы?",
       "new": true,
       "english": "Are you two definitely acquainted?"

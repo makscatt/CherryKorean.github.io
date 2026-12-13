@@ -469,6 +469,9 @@
       "video": "video/runbts/서른 넘어가도 다 친구더라.webm",
       "videoMp4": "video/runbts/mp4/서른 넘어가도 다 친구더라.mp4",
       "korean": "서른 넘어가도 다 친구더라",
+      "numbers": [
+        30
+      ],
       "russian": "Даже после 30-и все останемся друзьями",
       "english": "Even after turning 30, we're all still friends."
     },
@@ -539,6 +542,9 @@
       "video": "video/runbts/(10)열 시간.webm",
       "videoMp4": "video/runbts/mp4/(10)열 시간.mp4",
       "korean": "(10)열 시간",
+      "numbers": [
+        10
+      ],
       "russian": "10 часов",
       "english": "(10) hours."
     },
@@ -634,6 +640,9 @@
       "video": "video/runbts/(2800 Вон)이천팔백원으로.webm",
       "videoMp4": "video/runbts/mp4/(2800 Вон)이천팔백원으로.mp4",
       "korean": "이천팔백원으로",
+      "numbers": [
+        2800
+      ],
       "russian": "2800 Вон",
       "english": "It was 2800 won."
     },
@@ -669,6 +678,9 @@
       "video": "video/runbts/나랑 열 살 차이구나.webm",
       "videoMp4": "video/runbts/mp4/나랑 열 살 차이구나.mp4",
       "korean": "나랑 열 살 차이구나",
+      "numbers": [
+        10
+      ],
       "russian": "10 лет разница со мной",
       "english": "So, there's a ten-year age gap between us."
     },
@@ -882,6 +894,9 @@
       "video": "video/runbts/인사를 다시 한 번 더 크게 말하고 싶습니다.webm",
       "videoMp4": "video/runbts/mp4/인사를 다시 한 번 더 크게 말하고 싶습니다.mp4",
       "korean": "인사를 다시 한 번 더 크게 말하고 싶습니다",
+      "numbers": [
+        1
+      ],
       "russian": "Хочу снова еще сильнее выразить благодарность",
       "english": "I want to say my greetings one more time, louder.",
       "group": 1
@@ -890,6 +905,9 @@
       "video": "video/runbts/그리고 마지막으로 한 번 더.webm",
       "videoMp4": "video/runbts/mp4/그리고 마지막으로 한 번 더.mp4",
       "korean": "그리고 마지막으로 한 번 더",
+      "numbers": [
+        1
+      ],
       "russian": "И на последок еще разок",
       "english": "And finally, one more time.",
       "group": 2

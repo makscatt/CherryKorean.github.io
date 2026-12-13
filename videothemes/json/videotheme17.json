@@ -207,6 +207,9 @@
       "video": "video/demon/이렇게 손 하나 까딱해서.webm",
       "videoMp4": "video/demon/mp4/이렇게 손 하나 까딱해서.mp4",
       "korean": "이렇게 손 하나 까딱해서",
+      "numbers": [
+        1
+      ],
       "russian": "Вот так, едва шевельнув пальцем",
       "new": true,
       "english": "Just like this, with a little effort."
@@ -223,6 +226,9 @@
       "video": "video/demon/손님 한 분께서 통째로 빌리셔서.webm",
       "videoMp4": "video/demon/mp4/손님 한 분께서 통째로 빌리셔서.mp4",
       "korean": "손님 한 분께서 통째로 빌리셔서",
+      "numbers": [
+        1
+      ],
       "russian": "Один клиент полностью всё арендовал",
       "new": true,
       "english": "One customer rented it all."
@@ -295,6 +301,9 @@
       "video": "video/demon/못 해도 30분은 앉아 있어야 하지 않을까요.webm",
       "videoMp4": "video/demon/mp4/못 해도 30분은 앉아 있어야 하지 않을까요.mp4",
       "korean": "못 해도 30분은 앉아 있어야 하지 않을까요?",
+      "numbers": [
+        30
+      ],
       "russian": "Разве ты не должна хотя бы 30 минут посидеть, даже если не можешь?",
       "new": true,
       "english": "Shouldn't you at least sit for 30 minutes?"
@@ -319,6 +328,9 @@
       "video": "video/demon/지금 남자 손님 한 명 와 있죠.webm",
       "videoMp4": "video/demon/mp4/지금 남자 손님 한 명 와 있죠.mp4",
       "korean": "지금 남자 손님 한 명 와 있죠?",
+      "numbers": [
+        1
+      ],
       "russian": "Сейчас ведь тут один мужчина-клиент, да?",
       "new": true,
       "english": "There's a male guest here right now, right?"

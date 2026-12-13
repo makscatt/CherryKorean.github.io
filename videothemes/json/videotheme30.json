@@ -435,6 +435,9 @@
       "video": "video/apl/청이 한 가지 있습니다.webm",
       "videoMp4": "video/apl/mp4/청이 한 가지 있습니다.mp4",
       "korean": "청이 한 가지 있습니다",
+      "numbers": [
+        1
+      ],
       "russian": "У меня есть одна просьба",
       "english": "I have one request."
     },

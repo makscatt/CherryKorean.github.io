@@ -11,6 +11,9 @@
       "video": "video/landking/511 번.webm",
       "videoMp4": "video/landking/mp4/511 번.mp4",
       "korean": "오백십일 번",
+      "numbers": [
+        511
+      ],
       "russian": "Номер 511",
       "english": "Number 511."
     },
@@ -123,6 +126,10 @@
       "video": "video/landking/참치 한 줄 소고기 두 줄 김치 주먹밥 하나 포장인데요.webm",
       "videoMp4": "video/landking/mp4/참치 한 줄 소고기 두 줄 김치 주먹밥 하나 포장인데요.mp4",
       "korean": "참치 한 줄 소고기 두 줄 김치 주먹밥 하나 포장인데요",
+      "numbers": [
+        1,
+        2
+      ],
       "russian": "Одна порция тунца, две с говядиной и один кимчи рисовый шарик, всё на вынос",
       "english": "One tuna, two beef, and one kimchi rice ball to go."
     },
@@ -335,6 +342,9 @@
       "video": "video/landking/팀장 된 기념으로 한 마디만 할게.webm",
       "videoMp4": "video/landking/mp4/팀장 된 기념으로 한 마디만 할게.mp4",
       "korean": "팀장 된 기념으로 한 마디만 할게",
+      "numbers": [
+        1
+      ],
       "russian": "В честь того, что стал тимлидом, скажу пару слов",
       "new": true,
       "english": "I'll say just a word to celebrate becoming the team leader."
@@ -415,6 +425,9 @@
       "video": "video/landking/둘이 얼마나 됐어요.webm",
       "videoMp4": "video/landking/mp4/둘이 얼마나 됐어요.mp4",
       "korean": "둘이 얼마나 됐어요?",
+      "numbers": [
+        2
+      ],
       "russian": "Как долго вы вместе?",
       "new": true,
       "english": "How long have you two been together?"
@@ -423,6 +436,9 @@
       "video": "video/landking/이제 일년 좀 넘었어요.webm",
       "videoMp4": "video/landking/mp4/이제 일년 좀 넘었어요.mp4",
       "korean": "이제 일년 좀 넘었어요",
+      "numbers": [
+        1
+      ],
       "russian": "Чуть больше года",
       "new": true,
       "english": "It's been a little over a year now."

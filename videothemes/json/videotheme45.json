@@ -311,6 +311,9 @@
       "video": "video/apartment/그런 놈이 하나 있습니다.webm",
       "videoMp4": "video/apartment/mp4/그런 놈이 하나 있습니다.mp4",
       "korean": "그런 놈이 하나 있습니다.",
+      "numbers": [
+        1
+      ],
       "russian": "Есть один такой типок.",
       "new": true,
       "english": "There's one guy like that.",
@@ -374,6 +377,9 @@
       "video": "video/apartment/저희가 100억이 어디 있습니까.webm",
       "videoMp4": "video/apartment/mp4/저희가 100억이 어디 있습니까.mp4",
       "korean": "저희가 100억이 어디 있습니까?",
+      "numbers": [
+        10000000000
+      ],
       "russian": "Откуда у нас десять миллиардов?",
       "new": true,
       "english": "Where would we get ten billion won?",
@@ -500,6 +506,9 @@
       "video": "video/apartment/제가 법적 종사자로서 한 말씀 드리자면.webm",
       "videoMp4": "video/apartment/mp4/제가 법적 종사자로서 한 말씀 드리자면.mp4",
       "korean": "제가 법적 종사자로서 한 말씀 드리자면",
+      "numbers": [
+        1
+      ],
       "russian": "Скажу как человек при законе:",
       "new": true,
       "english": "Speaking as someone in the legal profession —",
@@ -594,6 +603,9 @@
       "video": "video/apartment/좀 이따 가서 커피 한잔 타와라.webm",
       "videoMp4": "video/apartment/mp4/좀 이따 가서 커피 한잔 타와라.mp4",
       "korean": "좀 이따 가서 커피 한잔 타와라.",
+      "numbers": [
+        1
+      ],
       "russian": "Сходи попозже, свари мне кофе.",
       "new": true,
       "english": "Go in a bit and make me a cup of coffee.",
@@ -803,6 +815,9 @@
       "video": "video/apartment/8천쯤 주고 사신 것 같은데.webm",
       "videoMp4": "video/apartment/mp4/8천쯤 주고 사신 것 같은데.mp4",
       "korean": "8천쯤 주고 사신 것 같은데.",
+      "numbers": [
+        8000
+      ],
       "russian": "Похоже, вы отдали за неё тысяч восемь.",
       "new": true,
       "english": "Looks like you paid about eight thousand for it.",

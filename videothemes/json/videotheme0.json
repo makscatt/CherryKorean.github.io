@@ -217,6 +217,9 @@
       "video": "video/weakhero2/한 번만 말할게.webm",
       "videoMp4": "video/weakhero2/mp4/한 번만 말할게.mp4",
       "korean": "한 번만 말할게",
+      "numbers": [
+        1
+      ],
       "russian": "Скажу только раз",
       "new": true,
       "english": "I'll say it just once."

@@ -734,6 +734,9 @@
       "video": "video/lesson/학생 하나가 죽어나가도.webm",
       "videoMp4": "video/lesson/mp4/학생 하나가 죽어나가도.mp4",
       "korean": "학생 하나가 죽어나가도",
+      "numbers": [
+        1
+      ],
       "russian": "Даже если погибнет один студент.",
       "new": true,
       "english": "Even if one student dies."
@@ -912,6 +915,9 @@
       "video": "video/lesson/딱 한 가지만 명심해.webm",
       "videoMp4": "video/lesson/mp4/딱 한 가지만 명심해.mp4",
       "korean": "딱 한 가지만 명심해",
+      "numbers": [
+        1
+      ],
       "russian": "Запомни только одну вещь.",
       "new": true,
       "english": "Just remember one thing."

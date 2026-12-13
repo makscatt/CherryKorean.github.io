@@ -87,6 +87,9 @@
       "video": "video/alldead/그럼 6등급까지는 어떻게든 해 볼게.webm",
       "videoMp4": "video/alldead/mp4/그럼 6등급까지는 어떻게든 해 볼게.mp4",
       "korean": "그럼 6등급까지는 어떻게든 해 볼게",
+      "numbers": [
+        6
+      ],
       "russian": "Ну ладно, до шестой ступени как-нибудь дотяну.",
       "new": true,
       "english": "Fine, I'll manage grade six somehow.",
@@ -168,6 +171,9 @@
       "video": "video/alldead/나 이번에 5등급까지 올릴 거라니까.webm",
       "videoMp4": "video/alldead/mp4/나 이번에 5등급까지 올릴 거라니까.mp4",
       "korean": "나 이번에 5등급까지 올릴 거라니까?",
+      "numbers": [
+        5
+      ],
       "russian": "Говорю же, в этот раз подтянусь до пятой ступени!",
       "new": true,
       "english": "I told you, this time I'll pull it up to grade five.",
@@ -195,6 +201,9 @@
       "video": "video/alldead/내가 너 한 대라도 때린 적 있어.webm",
       "videoMp4": "video/alldead/mp4/내가 너 한 대라도 때린 적 있어.mp4",
       "korean": "내가 너 한 대라도 때린 적 있어?",
+      "numbers": [
+        1
+      ],
       "russian": "Я тебя хоть раз ударил?",
       "new": true,
       "english": "Have I ever laid a hand on you?",
@@ -309,6 +318,9 @@
       "video": "video/alldead/둘 다 수고 많았고.webm",
       "videoMp4": "video/alldead/mp4/둘 다 수고 많았고.mp4",
       "korean": "둘 다 수고 많았고",
+      "numbers": [
+        2
+      ],
       "russian": "Вы оба молодцы, спасибо.",
       "new": true,
       "english": "You two did a good job.",
@@ -547,6 +559,9 @@
       "video": "video/alldead/야_ 우리 넷이 더블데이트냐.webm",
       "videoMp4": "video/alldead/mp4/야_ 우리 넷이 더블데이트냐.mp4",
       "korean": "야, 우리 넷이 더블데이트냐?",
+      "numbers": [
+        4
+      ],
       "russian": "Эй, мы что, вчетвером на двойном свидании?",
       "new": true,
       "english": "Hey, are the four of us on a double date?",

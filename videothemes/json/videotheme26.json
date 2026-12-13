@@ -67,6 +67,9 @@
       "video": "video/tafun/4만 원.webm",
       "videoMp4": "video/tafun/mp4/4만 원.mp4",
       "korean": "4만 원",
+      "numbers": [
+        40000
+      ],
       "russian": "40 тысяч вон",
       "english": "40,000 won."
     },
@@ -144,6 +147,9 @@
       "video": "video/tafun/3 번이거든요.webm",
       "videoMp4": "video/tafun/mp4/3 번이거든요.mp4",
       "korean": "3 번이거든요",
+      "numbers": [
+        3
+      ],
       "russian": "Это третий номер",
       "english": "It's number 3."
     },

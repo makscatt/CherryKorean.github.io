@@ -162,6 +162,9 @@
       "video": "video/weakhero/단어 하나라도 더 외워.webm",
       "videoMp4": "video/weakhero/mp4/단어 하나라도 더 외워.mp4",
       "korean": "단어 하나라도 더 외워",
+      "numbers": [
+        1
+      ],
       "russian": "Лучше выучи еще одно слово",
       "english": "Memorize at least one more word."
     },
@@ -267,6 +270,9 @@
       "video": "video/weakhero/한번만 또 그래 봐.webm",
       "videoMp4": "video/weakhero/mp4/한번만 또 그래 봐.mp4",
       "korean": "한번만 또 그래 봐",
+      "numbers": [
+        1
+      ],
       "russian": "Еще хоть раз так сделаете",
       "english": "Try that one more time."
     },
@@ -302,6 +308,9 @@
       "video": "video/weakhero/친구야 나 물 한 잔만.webm",
       "videoMp4": "video/weakhero/mp4/친구야 나 물 한 잔만.mp4",
       "korean": "친구야 나 물 한 잔만",
+      "numbers": [
+        1
+      ],
       "russian": "Друг, налей воды",
       "english": "Hey, can you get me a glass of water?"
     }
@@ -1003,6 +1012,9 @@
       "video": "video/weakhero2/한 번만 말할게.webm",
       "videoMp4": "video/weakhero2/mp4/한 번만 말할게.mp4",
       "korean": "한 번만 말할게",
+      "numbers": [
+        1
+      ],
       "russian": "Скажу только раз",
       "new": true,
       "english": "I’ll say it just once."

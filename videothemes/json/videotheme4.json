@@ -523,6 +523,9 @@
       "video": "video/allkdrama/한 판 더 해.webm",
       "videoMp4": "video/allkdrama/mp4/한 판 더 해.mp4",
       "korean": "한 판 더 해",
+      "numbers": [
+        1
+      ],
       "russian": "Еще раунд",
       "english": "Let's play one more round."
     },
@@ -537,6 +540,9 @@
       "video": "video/allkdrama/십만원을 드리겠습니다.webm",
       "videoMp4": "video/allkdrama/mp4/십만원을 드리겠습니다.mp4",
       "korean": "십만원을 드리겠습니다",
+      "numbers": [
+        100000
+      ],
       "russian": "Дам 100 тысяч вон",
       "english": "I'll give you 100,000 won."
     },
@@ -609,6 +615,9 @@
       "video": "video/allkdrama/만원만 빌려 주시면 안될까요.webm",
       "videoMp4": "video/allkdrama/mp4/만원만 빌려 주시면 안될까요.mp4",
       "korean": "만원만 빌려 주시면 안될까요",
+      "numbers": [
+        10000
+      ],
       "russian": "Одолжите мне 10 тысяч вон?",
       "english": "Could you lend me 10,000 won?"
     },
@@ -623,6 +632,9 @@
       "video": "video/allkdrama/알았어 7시.webm",
       "videoMp4": "video/allkdrama/mp4/알았어 7시.mp4",
       "korean": "알았어 7시",
+      "numbers": [
+        7
+      ],
       "russian": "Понял, в 7 часов",
       "english": "Got it, 7 o'clock."
     },
@@ -1117,6 +1129,9 @@
       "video": "video/parasites/24번도 확실해.webm",
       "videoMp4": "video/parasites/mp4/24번도 확실해.mp4",
       "korean": "24번도 확실해?",
+      "numbers": [
+        24
+      ],
       "russian": "Уверена в 24ом вопросе?",
       "english": "Are you sure about question 24?"
     },

@@ -427,6 +427,9 @@
       "video": "video/evilflower/2분 다 제 롤 모델이세요.webm",
       "videoMp4": "video/evilflower/mp4/2분 다 제 롤 모델이세요.mp4",
       "korean": "2분 다 제 롤 모델이세요",
+      "numbers": [
+        2
+      ],
       "russian": "Вы оба мои кумиры",
       "new": true,
       "english": "You both are my role models.",
@@ -452,6 +455,9 @@
       "video": "video/evilflower/다시 한번 말씀해 주시겠어요.webm",
       "videoMp4": "video/evilflower/mp4/다시 한번 말씀해 주시겠어요.mp4",
       "korean": "다시 한번 말씀해 주시겠어요?",
+      "numbers": [
+        1
+      ],
       "russian": "Не могли бы вы повторить ещё раз?",
       "new": true,
       "english": "Could you say that again?"
@@ -790,6 +796,9 @@
       "video": "video/evilflower/십이 층 사는 애예요.webm",
       "videoMp4": "video/evilflower/mp4/십이 층 사는 애예요.mp4",
       "korean": "십이 층 사는 애예요",
+      "numbers": [
+        12
+      ],
       "russian": "Парень живущий на 12 этаже",
       "new": true,
       "english": "He's the guy who lives on the 12th floor."
@@ -862,6 +871,9 @@
       "video": "video/evilflower/둘이 아는 사이야.webm",
       "videoMp4": "video/evilflower/mp4/둘이 아는 사이야.mp4",
       "korean": "둘이 아는 사이야?",
+      "numbers": [
+        2
+      ],
       "russian": "Мы знакомы?",
       "new": true,
       "english": "Do you two know each other?"
@@ -870,6 +882,9 @@
       "video": "video/evilflower/차 한잔 할래.webm",
       "videoMp4": "video/evilflower/mp4/차 한잔 할래.mp4",
       "korean": "차 한잔 할래?",
+      "numbers": [
+        1
+      ],
       "russian": "Хочешь чаю?",
       "new": true,
       "english": "Want to have some tea?",
@@ -946,6 +961,9 @@
       "video": "video/evilflower/십팔년 전에.webm",
       "videoMp4": "video/evilflower/mp4/십팔년 전에.mp4",
       "korean": "십팔년 전에",
+      "numbers": [
+        18
+      ],
       "russian": "Восемнадцать лет назад",
       "new": true,
       "english": "Eighteen years ago,",
@@ -955,6 +973,9 @@
       "video": "video/evilflower/살인 사건이 하나 있었어.webm",
       "videoMp4": "video/evilflower/mp4/살인 사건이 하나 있었어.mp4",
       "korean": "살인 사건이 하나 있었어",
+      "numbers": [
+        1
+      ],
       "russian": "Было одно убийство",
       "new": true,
       "english": "there was a murder case.",
@@ -1174,6 +1195,9 @@
       "video": "video/evilflower/천이백일호.webm",
       "videoMp4": "video/evilflower/mp4/천이백일호.mp4",
       "korean": "천이백일 호",
+      "numbers": [
+        1201
+      ],
       "russian": "Номер 1201",
       "new": true,
       "english": "Room 1201."

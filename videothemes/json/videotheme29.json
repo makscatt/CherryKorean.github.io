@@ -18,6 +18,9 @@
       "video": "video/suga/그래도 나름 한 시간 좀 넘게 했었는데.webm",
       "videoMp4": "video/suga/mp4/그래도 나름 한 시간 좀 넘게 했었는데.mp4",
       "korean": "그래도 나름 한 시간 좀 넘게 했었는데",
+      "numbers": [
+        1
+      ],
       "russian": "Но всё же я занимался этим чуть больше часа",
       "english": "Still, I spent a little over an hour on it."
     },
@@ -200,6 +203,9 @@
       "video": "video/suga/66 킬로예요.webm",
       "videoMp4": "video/suga/mp4/66 킬로예요.mp4",
       "korean": "66 킬로예요",
+      "numbers": [
+        66
+      ],
       "russian": "66 килограммов",
       "english": "It's 66 kilos."
     },
@@ -244,6 +250,9 @@
       "video": "video/suga/내 20대.webm",
       "videoMp4": "video/suga/mp4/내 20대.mp4",
       "korean": "내 20대",
+      "numbers": [
+        20
+      ],
       "russian": "Мои двадцатые",
       "english": "My twenties."
     },
@@ -300,6 +309,9 @@
       "video": "video/suga/사십도네요.webm",
       "videoMp4": "video/suga/mp4/사십도네요.mp4",
       "korean": "사십도네요",
+      "numbers": [
+        40
+      ],
       "russian": "Сорок градусов, да",
       "english": "It's forty degrees."
     },
@@ -363,6 +375,11 @@
       "video": "video/suga/이십일 이십오 삼십.webm",
       "videoMp4": "video/suga/mp4/이십일 이십오 삼십.mp4",
       "korean": "이십일 이십오 삼십",
+      "numbers": [
+        21,
+        25,
+        30
+      ],
       "russian": "Двадцать один, двадцать пять, тридцать",
       "english": "Twenty-one, twenty-five, thirty"
     },
@@ -370,6 +387,10 @@
       "video": "video/suga/이천십구년 초반부터 이천이십이년까지의.webm",
       "videoMp4": "video/suga/mp4/이천십구년 초반부터 이천이십이년까지의.mp4",
       "korean": "이천십구년 초반부터 이천이십이년까지의",
+      "numbers": [
+        2019,
+        2022
+      ],
       "russian": "С начала две тысячи девятнадцатого года до две тысячи двадцать второго года",
       "english": "From the early 2019 to 2022."
     },
@@ -377,6 +398,9 @@
       "video": "video/suga/이천육년에.webm",
       "videoMp4": "video/suga/mp4/이천육년에.mp4",
       "korean": "이천육년에",
+      "numbers": [
+        2006
+      ],
       "russian": "В две тысячи шестом году",
       "english": "In 2006,"
     },
@@ -435,6 +459,9 @@
       "video": "video/suga/2050년.webm",
       "videoMp4": "video/suga/mp4/2050년.mp4",
       "korean": "이천오십년",
+      "numbers": [
+        2050
+      ],
       "russian": "2050 год",
       "english": "The year 2050."
     },
@@ -499,6 +526,9 @@
       "video": "video/suga/내가 그 친구들보단 숨 참는 게 두 배 이상이 긴 거야.webm",
       "videoMp4": "video/suga/mp4/내가 그 친구들보단 숨 참는 게 두 배 이상이 긴 거야.mp4",
       "korean": "내가 그 친구들보단 숨 참는 게 두 배 이상이 긴 거야",
+      "numbers": [
+        2
+      ],
       "russian": "У меня задержка дыхания вдвое дольше, чем у тех ребят",
       "english": "I can hold my breath more than twice as long as those guys.",
       "group": 1
@@ -584,6 +614,9 @@
       "video": "video/suga/육십일.webm",
       "videoMp4": "video/suga/mp4/육십일.mp4",
       "korean": "육십일",
+      "numbers": [
+        61
+      ],
       "russian": "Шестьдесят один",
       "english": "Sixty-one."
     },
@@ -628,6 +661,9 @@
       "video": "video/suga/99퍼센트는 된다고 봐요.webm",
       "videoMp4": "video/suga/mp4/99퍼센트는 된다고 봐요.mp4",
       "korean": "구십구퍼센트는 된다고 봐요",
+      "numbers": [
+        99
+      ],
       "russian": "Я думаю, на 99% всё получится",
       "english": "I think it's 99% likely to work."
     },
@@ -698,6 +734,9 @@
       "video": "video/suga/두 번째 믹스테이프 ‘D-2’ 나왔어요.webm",
       "videoMp4": "video/suga/mp4/두 번째 믹스테이프 ‘D-2’ 나왔어요.mp4",
       "korean": "두 번째 믹스테이프 ‘D-2’ 나왔어요",
+      "numbers": [
+        2
+      ],
       "russian": "Второй микстейп ‘D-2’ вышел",
       "english": "The second mixtape 'D-2' is out."
     },
@@ -1015,6 +1054,9 @@
       "video": "video/suga/육세대는 형 정말 다를걸.webm",
       "videoMp4": "video/suga/mp4/육세대는 형 정말 다를걸.mp4",
       "korean": "육세대는 형 정말 다를걸",
+      "numbers": [
+        6
+      ],
       "russian": "Шестое поколение, брат, оно правда будет другим",
       "english": "The sixth generation will really be different, bro."
     },
@@ -1029,6 +1071,9 @@
       "video": "video/suga/이십사 년도에 나올 거 같고.webm",
       "videoMp4": "video/suga/mp4/이십사 년도에 나올 거 같고.mp4",
       "korean": "이십사 년도에 나올 거 같고",
+      "numbers": [
+        24
+      ],
       "russian": "Кажется, выйдет в двадцать четвертом году",
       "english": "I think it'll come out in twenty-four."
     },
@@ -1043,6 +1088,9 @@
       "video": "video/suga/일년을 담았죠.webm",
       "videoMp4": "video/suga/mp4/일년을 담았죠.mp4",
       "korean": "일년을 담았죠",
+      "numbers": [
+        1
+      ],
       "russian": "Я вложил в это целый год",
       "english": "I put a whole year into this."
     },
@@ -1057,6 +1105,9 @@
       "video": "video/suga/항상 육십킬로 대였는데.webm",
       "videoMp4": "video/suga/mp4/항상 육십킬로 대였는데.mp4",
       "korean": "항상 육십킬로 대였는데",
+      "numbers": [
+        60
+      ],
       "russian": "Я всегда весил в районе шестидесяти килограмм",
       "english": "I always weighed around sixty kilos."
     },

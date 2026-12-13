@@ -4,6 +4,9 @@
       "video": "video/kimsec/2초가 눈빛으로 보여주시죠.webm",
       "videoMp4": "video/kimsec/mp4/2초가 눈빛으로 보여주시죠.mp4",
       "korean": "2초가 눈빛으로 보여주시죠",
+      "numbers": [
+        2
+      ],
       "russian": "Покажите это взглядом за 2 секунды.",
       "new": true,
       "english": "Show it with your eyes in 2 seconds."
@@ -276,6 +279,9 @@
       "video": "video/kimsec/아까 봤어 둘이 만나고 있는 거.webm",
       "videoMp4": "video/kimsec/mp4/아까 봤어 둘이 만나고 있는 거.mp4",
       "korean": "아까 봤어, 둘이 만나고 있는 거",
+      "numbers": [
+        2
+      ],
       "russian": "Я вас недавно видел — вы двое вместе.",
       "new": true,
       "english": "I saw you earlier, the two of you are seeing each other."
@@ -502,6 +508,9 @@
       "video": "video/kimsec/지금 나 한 여자한테 몇 번을 쳐 있는 거야.webm",
       "videoMp4": "video/kimsec/mp4/지금 나 한 여자한테 몇 번을 쳐 있는 거야.mp4",
       "korean": "지금 나 한 여자한테 몇 번을 차이는 거야?",
+      "numbers": [
+        1
+      ],
       "russian": "Сколько раз меня уже бросает одна женщина?",
       "new": true,
       "english": "How many times am I getting dumped by the same woman?"

@@ -208,6 +208,9 @@
       "video": "video/pachinko/14년쯤 됐지.webm",
       "videoMp4": "video/pachinko/mp4/14년쯤 됐지.mp4",
       "korean": "14년쯤 됐지",
+      "numbers": [
+        14
+      ],
       "russian": "Лет четырнадцать уже.",
       "new": true,
       "english": "About fourteen years now.",
@@ -262,6 +265,9 @@
       "video": "video/pachinko/그래도 구천 엔이나 해요.webm",
       "videoMp4": "video/pachinko/mp4/그래도 구천 엔이나 해요.mp4",
       "korean": "그래도 구천 엔이나 해요",
+      "numbers": [
+        9000
+      ],
       "russian": "Но стоит целых девять тысяч иен.",
       "new": true,
       "english": "Still, it costs nine thousand yen.",

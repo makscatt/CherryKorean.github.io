@@ -6,6 +6,9 @@
       "video": "video/pinggyego/26일.webm",
       "videoMp4": "video/pinggyego/mp4/26일.mp4",
       "korean": "26일",
+      "numbers": [
+        26
+      ],
       "russian": "Двадцать шестого.",
       "new": true,
       "english": "The 26th.",
@@ -316,6 +319,9 @@
       "video": "video/pinggyego/둘 다 말도 못하고.webm",
       "videoMp4": "video/pinggyego/mp4/둘 다 말도 못하고.mp4",
       "korean": "둘 다 말도 못하고",
+      "numbers": [
+        2
+      ],
       "russian": "Оба и слова вымолвить не могли.",
       "new": true,
       "english": "Neither of them could say a word.",
@@ -325,6 +331,9 @@
       "video": "video/pinggyego/둘 다 약간.webm",
       "videoMp4": "video/pinggyego/mp4/둘 다 약간.mp4",
       "korean": "둘 다 약간",
+      "numbers": [
+        2
+      ],
       "russian": "Оба слегка...",
       "new": true,
       "english": "Both of them, kind of...",
@@ -352,6 +361,9 @@
       "video": "video/pinggyego/마지막에 그 18세 소녀가.webm",
       "videoMp4": "video/pinggyego/mp4/마지막에 그 18세 소녀가.mp4",
       "korean": "마지막에 그 18세 소녀가",
+      "numbers": [
+        18
+      ],
       "russian": "А в конце та восемнадцатилетняя девочка...",
       "new": true,
       "english": "And at the end, that eighteen-year-old girl...",
@@ -419,6 +431,9 @@
       "video": "video/pinggyego/본 적 있어 어렸을 때 한 번 본 적 있어.webm",
       "videoMp4": "video/pinggyego/mp4/본 적 있어 어렸을 때 한 번 본 적 있어.mp4",
       "korean": "본 적 있어 어렸을 때 한 번 본 적 있어",
+      "numbers": [
+        1
+      ],
       "russian": "Видел такое. В детстве один раз видел.",
       "new": true,
       "english": "I've seen one. Once, when I was a kid.",

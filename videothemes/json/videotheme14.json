@@ -241,6 +241,9 @@
       "video": "video/biglig/두 명만 웃겨볼게요.webm",
       "videoMp4": "video/biglig/mp4/두 명만 웃겨볼게요.mp4",
       "korean": " 두 명만 웃겨볼게요",
+      "numbers": [
+        2
+      ],
       "russian": "Хотя бы парочку попробуем рассмешить",
       "english": "I'll try to make at least two people laugh."
     },
@@ -306,6 +309,9 @@
       "video": "video/biglig/다섯 명만 웃겨볼게요.webm",
       "videoMp4": "video/biglig/mp4/다섯 명만 웃겨볼게요.mp4",
       "korean": "다섯 명만 웃겨볼게요",
+      "numbers": [
+        5
+      ],
       "russian": "Пятерых хотя бы попробуем рассмешить",
       "english": "I'll try to make at least five people laugh."
     },
@@ -334,6 +340,9 @@
       "video": "video/biglig/세 명만 웃겨볼게요.webm",
       "videoMp4": "video/biglig/mp4/세 명만 웃겨볼게요.mp4",
       "korean": "세 명만 웃겨볼게요",
+      "numbers": [
+        3
+      ],
       "russian": "Попробую рассмешить хотя бы троих",
       "english": "I'll try to make at least three people laugh."
     },
@@ -391,6 +400,9 @@
       "video": "video/biglig/아홉 시야.webm",
       "videoMp4": "video/biglig/mp4/아홉 시야.mp4",
       "korean": "아홉 시야",
+      "numbers": [
+        9
+      ],
       "russian": "Девять часов",
       "english": "It's nine o'clock.",
       "group": 1

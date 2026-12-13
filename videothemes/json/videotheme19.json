@@ -104,6 +104,9 @@
       "video": "video/ad/이십만원입니다.webm",
       "videoMp4": "video/ad/mp4/이십만원입니다.mp4",
       "korean": "이십만원입니다",
+      "numbers": [
+        200000
+      ],
       "russian": "200 000 вон",
       "english": "It's 200,000 won.",
       "group": 1
@@ -112,6 +115,9 @@
       "video": "video/ad/이십만원요.webm",
       "videoMp4": "video/ad/mp4/이십만원요.mp4",
       "korean": "이십만원요?",
+      "numbers": [
+        200000
+      ],
       "russian": "200 000 вон?",
       "english": "200,000 won?",
       "group": 1
@@ -176,6 +182,9 @@
       "video": "video/ad/오십오만원이에요.webm",
       "videoMp4": "video/ad/mp4/오십오만원이에요.mp4",
       "korean": "오십오만원이에요",
+      "numbers": [
+        550000
+      ],
       "russian": "550 000 вон",
       "english": "It's 550,000 won."
     },
@@ -183,6 +192,9 @@
       "video": "video/ad/사십오만원이에요.webm",
       "videoMp4": "video/ad/mp4/사십오만원이에요.mp4",
       "korean": "사십오만원이에요",
+      "numbers": [
+        450000
+      ],
       "russian": "450 000 вон",
       "english": "It's 450,000 won."
     },
@@ -190,6 +202,9 @@
       "video": "video/ad/이십칠만원.webm",
       "videoMp4": "video/ad/mp4/이십칠만원.mp4",
       "korean": "이십칠만원",
+      "numbers": [
+        270000
+      ],
       "russian": "270 000 вон",
       "english": "270,000 won."
     },

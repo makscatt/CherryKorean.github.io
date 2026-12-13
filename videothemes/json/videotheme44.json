@@ -276,6 +276,9 @@
       "video": "video/staywithme/나의 두 눈을 감으면.webm",
       "videoMp4": "video/staywithme/mp4/나의 두 눈을 감으면.mp4",
       "korean": "나의 두 눈을 감으면",
+      "numbers": [
+        2
+      ],
       "russian": "Стоит мне закрыть глаза —",
       "new": true,
       "english": "When I close my eyes,"

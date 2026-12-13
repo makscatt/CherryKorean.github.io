@@ -142,6 +142,9 @@
       "video": "video/bloodhounds/스물 일곱.webm",
       "videoMp4": "video/bloodhounds/mp4/스물 일곱.mp4",
       "korean": "스물 일곱(27)",
+      "numbers": [
+        27
+      ],
       "russian": "27",
       "english": "Twenty-seven."
     },
@@ -149,6 +152,9 @@
       "video": "video/bloodhounds/죄송합니다 형 저 스물다섯이에요.webm",
       "videoMp4": "video/bloodhounds/mp4/죄송합니다 형 저 스물다섯이에요.mp4",
       "korean": "죄송합니다 형 저 스물다섯이에요(25)",
+      "numbers": [
+        25
+      ],
       "russian": "Прошу прощения, старшой, мне 25",
       "english": "I'm sorry, hyung, I'm twenty-five."
     },
@@ -255,6 +261,9 @@
       "video": "video/bloodhounds/백이십.webm",
       "videoMp4": "video/bloodhounds/mp4/백이십.mp4",
       "korean": "백이십",
+      "numbers": [
+        120
+      ],
       "russian": "120",
       "english": "One hundred twenty.",
       "group": 2
@@ -494,6 +503,9 @@
       "video": "video/bloodhounds/하루에 이십도 벌 수 있을 걸.webm",
       "videoMp4": "video/bloodhounds/mp4/하루에 이십도 벌 수 있을 걸.mp4",
       "korean": "하루에 이십도 벌 수 있을 걸",
+      "numbers": [
+        20
+      ],
       "russian": "За день можно зарабатывать по 20манов(200 тысяч)",
       "new": true,
       "english": "You could make twenty a day."

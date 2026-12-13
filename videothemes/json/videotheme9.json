@@ -151,6 +151,9 @@
       "video": "video/deathgame/제가 (5)다섯 살 때.webm",
       "videoMp4": "video/deathgame/mp4/제가 (5)다섯 살 때.mp4",
       "korean": "제가 (5)다섯 살 때",
+      "numbers": [
+        5
+      ],
       "russian": "Когда мне было пять лет",
       "english": "When I was five years old."
     },
@@ -585,6 +588,9 @@
       "video": "video/deathgame/인간은 긴 시간 동안 단 한 번만 죽는 것.webm",
       "videoMp4": "video/deathgame/mp4/인간은 긴 시간 동안 단 한 번만 죽는 것.mp4",
       "korean": "인간은 긴 시간 동안 단 한 번만 죽는 것",
+      "numbers": [
+        1
+      ],
       "russian": "Человек за долгую жизнь умирает лишь один раз",
       "new": true,
       "english": "Humans only die once in a long lifetime."
@@ -593,6 +599,9 @@
       "video": "video/deathgame/넌 앞으로 열두 번 죽게 된다.webm",
       "videoMp4": "video/deathgame/mp4/넌 앞으로 열두 번 죽게 된다.mp4",
       "korean": "넌 앞으로 열두 번 죽게 된다",
+      "numbers": [
+        12
+      ],
       "russian": "Ты отныне умрёшь двенадцать раз",
       "new": true,
       "english": "You'll die twelve times from now on."
@@ -660,6 +669,9 @@
       "video": "video/deathgame/서른 세 살이다.webm",
       "videoMp4": "video/deathgame/mp4/서른 세 살이다.mp4",
       "korean": "서른 세 살이다",
+      "numbers": [
+        33
+      ],
       "russian": "Мне тридцать три года",
       "new": true,
       "english": "I'm thirty-three years old.",

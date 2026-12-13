@@ -6,6 +6,9 @@
       "video": "video/colony/11입니다. 말씀하세요.webm",
       "videoMp4": "video/colony/mp4/11입니다. 말씀하세요.mp4",
       "korean": "11입니다. 말씀하세요.",
+      "numbers": [
+        11
+      ],
       "russian": "Одиннадцатый на связи. Говорите.",
       "new": true,
       "english": "Unit eleven. Go ahead.",
@@ -24,6 +27,9 @@
       "video": "video/colony/야 너 10분 늦었어.webm",
       "videoMp4": "video/colony/mp4/야 너 10분 늦었어.mp4",
       "korean": "야 너 10분 늦었어",
+      "numbers": [
+        10
+      ],
       "russian": "Эй, ты на десять минут опаздываешь.",
       "new": true,
       "english": "Hey, you're ten minutes late.",
@@ -298,6 +304,9 @@
       "video": "video/colony/마지막이니까 뭐 하나만 물어보자.webm",
       "videoMp4": "video/colony/mp4/마지막이니까 뭐 하나만 물어보자.mp4",
       "korean": "마지막이니까 뭐 하나만 물어보자",
+      "numbers": [
+        1
+      ],
       "russian": "Раз уж в последний раз — спрошу одно.",
       "new": true,
       "english": "Since it's the last time, let me ask you one thing.",
@@ -354,6 +363,9 @@
       "video": "video/colony/세 분이세요_ 네_ 세 명이요.webm",
       "videoMp4": "video/colony/mp4/세 분이세요_ 네_ 세 명이요.mp4",
       "korean": "세 분이세요? 네, 세 명이요.",
+      "numbers": [
+        3
+      ],
       "russian": "Вас трое? — Да, трое.",
       "new": true,
       "english": "Is it three of you? — Yes, three.",
@@ -471,6 +483,9 @@
       "video": "video/colony/100_ 실패할 것 같은데.webm",
       "videoMp4": "video/colony/mp4/100_ 실패할 것 같은데.mp4",
       "korean": "100% 실패할 것 같은데.",
+      "numbers": [
+        100
+      ],
       "russian": "По-моему, это стопроцентно провалится.",
       "new": true,
       "english": "I think this will fail, guaranteed.",
@@ -610,6 +625,9 @@
       "video": "video/colony/3층 A동 복도에요.webm",
       "videoMp4": "video/colony/mp4/3층 A동 복도에요.mp4",
       "korean": "3층 A동 복도에요",
+      "numbers": [
+        3
+      ],
       "russian": "Это коридор корпуса А, третий этаж.",
       "new": true,
       "english": "It's the third-floor corridor, building A.",
@@ -879,6 +897,9 @@
       "video": "video/colony/C동 15층 복도입니다.webm",
       "videoMp4": "video/colony/mp4/C동 15층 복도입니다.mp4",
       "korean": "C동 15층 복도입니다.",
+      "numbers": [
+        15
+      ],
       "russian": "Это коридор корпуса C, пятнадцатый этаж.",
       "new": true,
       "english": "It's the 15th-floor corridor, building C.",
