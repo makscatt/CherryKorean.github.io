@@ -824,12 +824,11 @@
     {
       "video": "video/skzcode/드론 격추시킬거에요.webm",
       "videoMp4": "video/skzcode/mp4/드론 격추시킬거에요.mp4",
-      "korean": "드론 격추시킬거에요",
+      "korean": "드론 격추시킬 거예요",
       "russian": "Я дрон собью",
       "new": true,
       "english": "I'm going to shoot down the drone",
-      "timing": "10:54",
-      "note": "написано 거에요 — разбирать как -ㄹ 거예요"
+      "timing": "10:54"
     },
     {
       "video": "video/skzcode/아 너무 힘들잖아요.webm",
